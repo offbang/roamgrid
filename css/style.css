@@ -1,4 +1,29 @@
 
+/* ==========================================================================
+   RoamGrid Digital Studio — blueprint.css
+   "Drafting table" identity: blueprint navy ink on drafting-paper grey,
+   two-axis grid rules, squared geometry, electric-blue accent.
+
+   01 Tokens (incl. dark "negative blueprint" swap)
+   02 Reset & base
+   03 Typography
+   04 Layout utilities
+   05 Buttons & links
+   06 Header / navigation
+   07 Hero
+   08 Featured work
+   09 Services
+   10 Pricing
+   11 FX converter
+   12 Editorial page
+   13 ROI calculator
+    15 Contact
+   16 Footer / CTA
+   17 Motion
+   18 Responsive
+   ========================================================================== */
+
+/* -------------------------------------------------- 01 Tokens ---------- */
 :root {
   --bg: #e9edf4;
   --bg-alt: #dfe6f0;
