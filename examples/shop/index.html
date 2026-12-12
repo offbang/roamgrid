@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunda &amp; Co. — Handmade Homeware (Example Site)</title>
+  <meta name="description" content="Example online shop built by RoamGrid Digital Studio: a catalogue, bag counter and mobile money checkout flow for a handmade homeware brand.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="demo-bar">
+    <span><strong>Example site</strong> &middot; a demo shop &middot; built by RoamGrid Digital Studio</span>
+    <a href="../../index.html">Back to studio &rarr;</a>
+  </div>
+
+  <header class="masthead">
+    <a class="wordmark" href="index.html">Sunda&nbsp;&amp;&nbsp;Co.</a>
+    <nav class="masthead-nav" aria-label="Shop">
+      <a href="#shop">Shop</a>
+      <a href="#story">Story</a>
+      <a href="#delivery">Delivery</a>
+    </nav>
+    <button class="bag" type="button" id="bag">
+      Bag <span class="bag-count" id="bag-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Handmade in Kampala</p>
+        <h1>Made by hand.<br>Priced honestly.</h1>
+        <p class="hero-sub">
+          Throws, sandals and cups woven and finished by nine makers in Ntinda.
+          Small batches, natural materials, no middleman markup.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn--amber" href="#shop">Shop the batch</a>
+          <a class="btn btn--ink" href="#story">Meet the makers</a>
+        </div>
+      </div>
+      <figure class="hero-img">
+        <img src="img/throw.jpg" alt="Folded striped cotton throw" width="1024" height="1024">
+      </figure>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Free delivery in Kampala over UGX 150,000</span>
+        <span>&bull;</span>
+        <span>Made to order in 5 days</span>
+        <span>&bull;</span>
+        <span>Pay with MTN, Airtel or M-Pesa</span>
+        <span>&bull;</span>
+        <span>Free delivery in Kampala over UGX 150,000</span>
+        <span>&bull;</span>
+        <span>Made to order in 5 days</span>
+        <span>&bull;</span>
+        <span>Pay with MTN, Airtel or M-Pesa</span>
+        <span>&bull;</span>
+      </div>
+    </div>
+
+    <section class="shop" id="shop">
+      <div class="shop-head">
+        <h2>This month's batch</h2>
+        <p>Twelve pieces. When they are gone, the next batch opens on the first Monday.</p>
+      </div>
+
+      <div class="products">
+        <article class="product">
+          <div class="product-img">
+            <img src="img/throw.jpg" alt="Rust and cream striped cotton throw" width="1024" height="1024">
+            <span class="tag">3 left</span>
+          </div>
+          <div class="product-info">
+            <h3>Kikoy Throw</h3>
+            <p class="product-desc">Hand-woven cotton, 180 &times; 130 cm, rust and cream stripe.</p>
+            <div class="product-buy">
+              <span class="price">UGX 185,000</span>
+              <button class="add" type="button" data-name="Kikoy Throw" data-price="185000">Add to bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-img">
+            <img src="img/sandals.jpg" alt="Tan handmade leather sandals" width="1024" height="1024">
+            <span class="tag">Made to order</span>
+          </div>
+          <div class="product-info">
+            <h3>Kajjansi Sandal</h3>
+            <p class="product-desc">Vegetable-tanned leather, stitched sole, sizes 36 to 46.</p>
+            <div class="product-buy">
+              <span class="price">UGX 120,000</span>
+              <button class="add" type="button" data-name="Kajjansi Sandal" data-price="120000">Add to bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-img">
+            <img src="img/cup.jpg" alt="Cream ceramic cup with a terracotta rim" width="1024" height="1024">
+            <span class="tag">Set of 2</span>
+          </div>
+          <div class="product-info">
+            <h3>Terracotta Cup</h3>
+            <p class="product-desc">Wheel-thrown stoneware, 300 ml, dishwasher safe.</p>
+            <div class="product-buy">
+              <span class="price">UGX 75,000</span>
+              <button class="add" type="button" data-name="Terracotta Cup" data-price="75000">Add to bag</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-inner">
+        <p class="eyebrow">Our story</p>
+        <h2>Nine makers, one workshop, no shortcuts.</h2>
+        <p>
+          Sunda &amp; Co. started in 2019 when Aisha Nabukeera sold her first blanket from
+          a stall at the Ntinda craft market. Today the workshop trains four apprentices
+          a year and pays every maker per piece, on the day the piece is finished.
+        </p>
+        <p class="story-stats">
+          <span><strong>9</strong> makers</span>
+          <span><strong>2019</strong> founded</span>
+          <span><strong>100%</strong> natural fibre</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="delivery" id="delivery">
+      <div class="delivery-grid">
+        <article>
+          <h3>Pay how you already pay</h3>
+          <p>MTN Mobile Money, Airtel Money or M-Pesa. You get a receipt by SMS and a confirming call the same day.</p>
+        </article>
+        <article>
+          <h3>Delivery</h3>
+          <p>Kampala and Entebbe next day, UGX 10,000. Upcountry in three days by bus. Free over UGX 150,000.</p>
+        </article>
+        <article>
+          <h3>Returns</h3>
+          <p>Fourteen days, unworn and unwashed. We cover the return if the piece reached you damaged.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="signup">
+      <div class="signup-inner">
+        <div>
+          <h2>First look at every batch</h2>
+          <p>One email a month, on batch day. No other mail, ever.</p>
+        </div>
+        <form class="signup-form" id="signup-form">
+          <label class="sr-only" for="email">Email address</label>
+          <input type="email" id="email" placeholder="you@example.com" required>
+          <button class="btn btn--amber" type="submit">Notify me</button>
+          <p class="signup-msg" id="signup-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mastfoot">
+    <p>Sunda &amp; Co. &middot; Example site, not a real shop</p>
+    <p>Built by <a href="../../index.html">RoamGrid Digital Studio</a></p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    var count = 0;
+    var bagCount = document.getElementById('bag-count');
+    var toast = document.getElementById('toast');
+    var timer;
+
+    function ping(message) {
+      toast.textContent = message;
+      toast.classList.add('is-on');
+      clearTimeout(timer);
+      timer = setTimeout(function () { toast.classList.remove('is-on'); }, 2200);
+    }
+
+    document.querySelectorAll('.add').forEach(function (button) {
+      button.addEventListener('click', function () {
+        count += 1;
+        bagCount.textContent = count;
+        ping(button.getAttribute('data-name') + ' added to the bag.');
+      });
+    });
+
+    document.getElementById('signup-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      document.getElementById('signup-msg').textContent = 'Thank you. This demo form sends nothing.';
+      event.target.reset();
+    });
+  </script>
+
+</body>
+</html>
