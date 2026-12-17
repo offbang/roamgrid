@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — RoamGrid Digital Studio</title>
+  <meta name="description" content="Meet the founder and web designer behind RoamGrid Digital Studio in Mbarara, Uganda. Clear, fast websites for businesses, schools, authors and hospitality venues — with no agency bloat.">
+  <link rel="canonical" href="https://roamgrid.co/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RoamGrid Digital Studio">
+  <meta property="og:title" content="About — RoamGrid Digital Studio">
+  <meta property="og:description" content="The founder and web designer behind RoamGrid Digital Studio in Mbarara, Uganda. Direct communication, clear pricing and fast mobile-first builds.">
+  <meta property="og:url" content="https://roamgrid.co/about.html">
+  <meta property="og:image" content="https://roamgrid.co/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About — RoamGrid Digital Studio">
+  <meta name="twitter:description" content="The founder and web designer behind RoamGrid Digital Studio in Mbarara, Uganda. Direct communication, clear pricing and fast mobile-first builds.">
+  <meta name="twitter:image" content="https://roamgrid.co/assets/og-image.png">
+  <meta name="theme-color" content="#F7F4EE">
+  <link rel="icon" href="assets/roamgrid-favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=6">
+  <script>
+    /* Apply the saved color theme before first paint (engine in js/main.js). */
+    try {
+      if (localStorage.getItem("rg-theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="about">
+  <div class="page-loader" id="page-loader" role="status" aria-label="Loading RoamGrid Digital Studio" style="position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;background:#F7F4EE;">
+    <img src="assets/roamgrid-logo-black.png" alt="RoamGrid Digital Studio" width="250" height="73">
+    <span class="page-loader__bar" aria-hidden="true"></span>
+  </div>
+  <script>
+    /* Dismiss the loader: after load + a short minimum show time, with a hard timeout. */
+    (function () {
+      var l = document.getElementById("page-loader");
+      if (!l) return;
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce) { if (l.parentNode) l.parentNode.removeChild(l); return; }
+      var start = Date.now(), done = false;
+      function hide() {
+        if (done) return;
+        done = true;
+        var wait = Math.max(0, 500 - (Date.now() - start));
+        setTimeout(function () {
+          l.classList.add("is-done");
+          setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 500);
+        }, wait);
+      }
+      if (document.readyState === "complete") hide();
+      else window.addEventListener("load", hide, { once: true });
+      setTimeout(hide, 2200);
+    })();
+  </script>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================ HEADER ============ -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="RoamGrid Digital Studio — home">
+        <img src="assets/logo.svg" alt="RoamGrid Digital Studio" class="logo-img" width="440" height="128"
+             fetchpriority="high" onerror="this.onerror=null;this.src='assets/roamgrid-logo-black.png';">
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="why-you-need-a-website.html">Why a Website</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="currency-picker">
+          <label for="currency-select">Display currency</label>
+          <select id="currency-select" aria-label="Display currency">
+            <option value="UGX">UGX</option>
+            <option value="KES">KES</option>
+            <option value="RWF">RWF</option>
+            <option value="SSP">SSP</option>
+            <option value="ZAR">ZAR</option>
+            <option value="USD" selected>USD</option>
+            <option value="GBP">GBP</option>
+          </select>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch to dark mode">
+          <span class="theme-toggle__track" aria-hidden="true"><span class="theme-toggle__knob"></span></span>
+          <span class="theme-toggle__label" aria-hidden="true">Dark</span>
+        </button>
+        <a class="btn btn--sm" href="contact.html">Start a Project</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- =================================== FOUNDER HERO ============= -->
+    <section class="hero">
+      <div class="wrap about-hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow eyebrow--line">About RoamGrid Digital Studio</p>
+          <h1>Built for clarity &amp; growth.</h1>
+          <p class="lede">
+            I am the founder and web designer behind RoamGrid Digital Studio, based in
+            Mbarara, Uganda. I design and build websites for small businesses, schools,
+            authors and hospitality venues — working with you directly, without agency
+            bloat.
+          </p>
+          <p class="muted">
+            Every site is planned, written, designed and built by one person. That keeps
+            the work clear, the price honest and the timeline short. You always know who
+            is doing the work and what happens next.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href="contact.html">Start a Project</a>
+            <a class="btn btn--ghost" href="#how-i-work">How I Work</a>
+          </div>
+        </div>
+
+        <figure class="founder-figure reveal">
+          <img src="images/founder.jpg" alt="Founder and web designer behind RoamGrid Digital Studio" class="founder-photo" width="800" height="1000" decoding="async">
+          <figcaption>
+            <span class="founder-chip">Founder &amp; web designer</span>
+            <span>Mbarara, Uganda &middot; Working worldwide</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =================================== WHO I WORK WITH ========== -->
+    <section class="section section--alt" id="who-i-work-with">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--line">Who I work with</p>
+          <h2>Websites for the work you do</h2>
+          <p class="muted">
+            Most of my clients run small, busy teams. They need a site that is easy to
+            read, easy to update and easy to find on a phone.
+          </p>
+        </div>
+
+        <div class="grid grid--4">
+          <article class="service-card reveal">
+            <span class="idx">01</span>
+            <h3>Businesses</h3>
+            <p>
+              Shops, clinics, firms and workshops. A clear site that says what you do
+              and makes it easy to call, message or visit.
+            </p>
+            <ul class="service-list">
+              <li>Services and contact pages</li>
+              <li>WhatsApp and call buttons</li>
+              <li>Enquiry form to your inbox</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="idx">02</span>
+            <h3>Schools</h3>
+            <p>
+              Admissions, term dates, fees and a prospectus in one place. Parents get
+              answers without calling the office.
+            </p>
+            <ul class="service-list">
+              <li>Admissions steps and forms</li>
+              <li>Fee tables and term dates</li>
+              <li>WhatsApp line for parents</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="idx">03</span>
+            <h3>Authors</h3>
+            <p>
+              A clean home for your books, writing and events. Readers can find your
+              work and reach you in one tap.
+            </p>
+            <ul class="service-list">
+              <li>Book and writing pages</li>
+              <li>Events and press details</li>
+              <li>Direct contact form</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="idx">04</span>
+            <h3>Hospitality venues</h3>
+            <p>
+              Guest houses, restaurants, lodges and tour operators. Rooms, menus,
+              bookings and directions in one place.
+            </p>
+            <ul class="service-list">
+              <li>Room or menu pages</li>
+              <li>Booking and reservation forms</li>
+              <li>Directions and map links</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================== HOW I WORK =============== -->
+    <section class="section" id="how-i-work">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--line">How I work</p>
+          <h2>Three simple rules</h2>
+          <p class="muted">
+            No hidden steps and no long chain of people. Here is what working together
+            looks like.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="service-card reveal">
+            <span class="idx">01</span>
+            <h3>Direct communication</h3>
+            <p>
+              You talk to me, not a sales team. I answer questions by email or WhatsApp,
+              usually the same working day, and I send an update at every stage.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="idx">02</span>
+            <h3>Clear pricing, no surprises</h3>
+            <p>
+              You get a fixed price in writing before work starts, with the scope
+              listed. Anything extra is agreed first, so there is no surprise bill.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="idx">03</span>
+            <h3>Fast, mobile-first builds</h3>
+            <p>
+              Every site is designed for a phone first and tested on real devices. At
+              handover you get your logins, written notes and a short training session.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== CTA ================ -->
+    <section class="section" id="start">
+      <div class="wrap">
+        <div class="cta-band reveal">
+          <div>
+            <h2>Let's build something clear.</h2>
+            <p>
+              Open the example sites to see the range, or send a short brief. I reply
+              within one working day.
+            </p>
+            <p class="cta-links">
+              Or reach me direct:
+              <a href="mailto:hello@roamgrid.co">hello@roamgrid.co</a>
+              &middot;
+              <a href="https://wa.me/256744498583?text=Hello%20RoamGrid%20Digital%20Studio%2C%20I%27d%20like%20a%20quote."
+                 data-wa
+                 data-wa-text="Hello RoamGrid Digital Studio, I'd like a quote. I found you via {page}."
+                 target="_blank" rel="noopener">WhatsApp +256 744 498583</a>
+            </p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--on-dark" href="index.html#work">See Example Work</a>
+            <a class="btn btn--ghost-on-dark" href="contact.html">Start a Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================ FOOTER =========== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/roamgrid-logo-white.png" alt="RoamGrid Digital Studio" class="logo-img" width="440" height="128" loading="lazy" decoding="async">
+          <p>
+            Built for clarity &amp; growth. We design and build websites for
+            businesses, schools, authors and hospitality venues, wherever they are.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="why-you-need-a-website.html">Why a Website</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Packages</h4>
+          <ul>
+            <li><a href="pricing.html#tiers">Single-Page Launch</a></li>
+            <li><a href="pricing.html#tiers">Full Brand &amp; Web</a></li>
+            <li><a href="pricing.html#tiers">Custom Web App</a></li>
+            <li><a href="pricing.html#calculator">Currency Converter</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="contact.html">WhatsApp Booking</a></li>
+            <li><a href="https://wa.me/256744498583?text=Hello%20RoamGrid%20Digital%20Studio%2C%20I%27d%20like%20a%20quote." data-wa data-wa-text="Hello RoamGrid Digital Studio, I'd like a quote. I found you via {page}." target="_blank" rel="noopener">Direct WhatsApp chat</a></li>
+            <li><a href="mailto:hello@roamgrid.co">hello@roamgrid.co</a></li>
+            <li><a href="https://instagram.com/offbang.sk" target="_blank" rel="noopener">Instagram &middot; @offbang.sk</a></li>
+            <li><a href="https://x.com/offbang.sk" target="_blank" rel="noopener">X &middot; @offbang.sk</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> RoamGrid Digital Studio &middot; roamgrid.co</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/currency.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
