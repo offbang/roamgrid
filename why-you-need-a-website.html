@@ -3,10 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Why You Need a Website — RoamGrid Digital Studio</title>
-  <meta name="description" content="Social media is rented land. See how a dedicated website builds trust, captures mobile-money orders 24/7, and stops the leads you lose every month without one.">
+  <title>Why Your Business Needs a Website — RoamGrid Digital Studio</title>
+  <meta name="description" content="If customers can only find you on social media, your reach depends on an app you do not control. See what a simple website does for a shop, school, author or guest house — and what it costs to go without one.">
+  <link rel="canonical" href="https://roamgrid.co/why-you-need-a-website.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RoamGrid Digital Studio">
+  <meta property="og:title" content="Why Your Business Needs a Website — RoamGrid Digital Studio">
+  <meta property="og:description" content="What a simple website does for a shop, school, author or guest house — and what it costs to go without one.">
+  <meta property="og:url" content="https://roamgrid.co/why-you-need-a-website.html">
+  <meta property="og:image" content="https://roamgrid.co/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Why Your Business Needs a Website — RoamGrid Digital Studio">
+  <meta name="twitter:description" content="What a simple website does for a shop, school, author or guest house — and what it costs to go without one.">
+  <meta name="twitter:image" content="https://roamgrid.co/assets/og-image.png">
+  <meta name="theme-color" content="#F7F4EE">
   <link rel="icon" href="assets/roamgrid-favicon.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=6">
   <script>
     /* Apply the saved color theme before first paint (engine in js/main.js). */
     try {
@@ -17,18 +34,45 @@
   </script>
 </head>
 <body data-page="why-a-website">
+  <div class="page-loader" id="page-loader" role="status" aria-label="Loading RoamGrid Digital Studio" style="position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;background:#F7F4EE;">
+    <img src="assets/roamgrid-logo-black.png" alt="RoamGrid Digital Studio" width="250" height="73">
+    <span class="page-loader__bar" aria-hidden="true"></span>
+  </div>
+  <script>
+    /* Dismiss the loader: after load + a short minimum show time, with a hard timeout. */
+    (function () {
+      var l = document.getElementById("page-loader");
+      if (!l) return;
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce) { if (l.parentNode) l.parentNode.removeChild(l); return; }
+      var start = Date.now(), done = false;
+      function hide() {
+        if (done) return;
+        done = true;
+        var wait = Math.max(0, 500 - (Date.now() - start));
+        setTimeout(function () {
+          l.classList.add("is-done");
+          setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 500);
+        }, wait);
+      }
+      if (document.readyState === "complete") hide();
+      else window.addEventListener("load", hide, { once: true });
+      setTimeout(hide, 2200);
+    })();
+  </script>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ============================================ HEADER ============ -->
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html" aria-label="RoamGrid Digital Studio — home">
-        <img src="assets/logo.svg" alt="RoamGrid Digital Studio" class="logo-img"
-             onerror="this.onerror=null;this.src='assets/roamgrid-logo-black.png';">
+        <img src="assets/logo.svg" alt="RoamGrid Digital Studio" class="logo-img" width="440" height="128"
+             fetchpriority="high" onerror="this.onerror=null;this.src='assets/roamgrid-logo-black.png';">
       </a>
 
       <nav class="nav" id="site-nav" aria-label="Primary">
         <a href="why-you-need-a-website.html" aria-current="page">Why a Website</a>
+        <a href="about.html">About</a>
         <a href="pricing.html">Pricing</a>
         <a href="contact.html">Contact</a>
       </nav>
@@ -63,14 +107,12 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy reveal">
-          <p class="eyebrow eyebrow--line">A plain-language case for ownership</p>
-          <h1>Your business deserves an address of its own</h1>
+          <p class="eyebrow eyebrow--line">A plain-language case for owning your own site</p>
+          <h1>Your business deserves its own address</h1>
           <p class="lede">
-            If customers can only find you inside somebody else's app, you are building
-            on borrowed ground. This page is for the shop owner, author, printer, or
-            vendor — and for schools, educational institutions, and academy portals —
-            asking whether a website is still worth it in
-            <span class="mono">2026</span>. The numbers say yes.
+            If customers can only find you inside a social app, your reach depends on a
+            company you do not control. Here is what a simple website does for a shop,
+            school, author or guest house — and what it costs to go without one.
           </p>
           <div class="btn-row">
             <a class="btn" href="#calculator">Estimate what you lose</a>
@@ -78,20 +120,20 @@
           </div>
         </div>
 
-        <aside class="hero-meta reveal" aria-label="Key figures">
+        <aside class="hero-meta reveal" aria-label="The short version">
           <p class="eyebrow">The short version</p>
           <dl class="hero-stats">
             <div>
-              <dt>87%</dt>
-              <dd>Research online first</dd>
-            </div>
-            <div>
-              <dt>3s</dt>
-              <dd>Before a visitor leaves</dd>
-            </div>
-            <div>
               <dt>24/7</dt>
-              <dd>Your storefront open</dd>
+              <dd>Your site never closes</dd>
+            </div>
+            <div>
+              <dt>1 link</dt>
+              <dd>To share in chat, on print or in your bio</dd>
+            </div>
+            <div>
+              <dt>0 ads</dt>
+              <dd>No platform decides who sees you</dd>
             </div>
           </dl>
           <p class="hero-note">
@@ -108,36 +150,33 @@
         <div class="split">
           <div class="reveal">
             <p class="chapter-no">CHAPTER 01</p>
-            <h2>Social media is rented land</h2>
+            <h2>Social media is not yours</h2>
           </div>
 
           <div class="prose reveal">
             <p>
-              A follower count feels like ownership, but it is a tenancy agreement you
-              never signed. The platform sets the rent — and the rent is
-              <strong>reach</strong>. Post something today and the platform decides how
-              many of your own followers actually see it. That decision is made by an
-              algorithm tuned to keep people inside the app, not to send them to you.
+              A big follower count feels like owning something. It is not. The platform
+              decides how many of your own followers see each post. That decision is
+              made to keep people inside the app — not to send them to your shop.
             </p>
             <p>
-              Then there are the abrupt evictions. Accounts get suspended without warning —
-              sometimes from a single reported comment, sometimes from a login that looked
-              unusual. When that happens, your catalogue, your messages, your customer
-              history, and years of social proof vanish in the same afternoon. There is no
-              appeal counter, no store manager to ask, and no export button.
+              Accounts also get suspended without warning. Sometimes it is one reported
+              comment. Sometimes it is a login that looked odd. When that happens, your
+              photos, your catalogue, your messages and years of reviews can vanish in
+              one afternoon. There is no shop manager to call, and no export button.
             </p>
             <p>
-              A website removes the landlord from the equation. The domain is yours, the
-              content is yours, the mailing list is yours, and the ranking you build
-              compounds for years instead of expiring with the next algorithm change.
+              A website takes that risk away. The domain is yours. The content is
+              yours. The customer list is yours. And the search ranking you build keeps
+              working for years instead of ending with the next change to the app.
             </p>
 
             <div class="callout">
               <h4>The one-line test</h4>
               <p>
-                If your platform account closed tomorrow, would a customer who searches
-                your business name still find a way to buy from you? If the answer is no,
-                you do not have a customer base — you have an audience you rent.
+                If your social account closed tomorrow, could a customer who searches
+                your business name still find you and buy from you? If not, you have an
+                audience you rent — not a business you own.
               </p>
             </div>
           </div>
@@ -151,48 +190,46 @@
         <div class="split">
           <div class="reveal">
             <p class="chapter-no">CHAPTER 02</p>
-            <h2>The 24/7 digital storefront</h2>
+            <h2>Open after hours</h2>
           </div>
 
           <div class="prose reveal">
             <p>
-              The enquiries do not arrive only when you are behind the counter. They come
-              at 11pm from someone comparing prices, on Sunday morning from a parent
-              ordering school materials, from a different time zone entirely. Every one
-              of those moments is revenue you either capture or lose to whoever answers
-              first.
+              Enquiries do not wait for office hours. They come at 11pm from someone
+              comparing prices, on Sunday morning from a parent looking up school fees,
+              or from a country in another time zone. Each one is a sale you either win
+              or lose to whoever answers first.
             </p>
             <p>
-              A well-built site keeps working while you sleep: a catalogue with real
-              prices, an order form that captures what the customer wants, and a WhatsApp
-              hand-off that continues the conversation in the app they already use. When
-              mobile money is wired in, the payment lands before the conversation even
-              starts. For a school or academy, the same storefront publishes the
-              prospectus and the fee structure, shows candidate success cards, and
-              routes admissions questions straight to WhatsApp before the office opens.
+              A good site keeps working while you sleep: a catalogue with real prices, a
+              form that collects what the customer wants, and a WhatsApp hand-off that
+              continues the chat in the app they already use. When mobile money details
+              are right there, payment can land before you open. For a school, the same
+              site publishes the prospectus and the fee table, and sends admissions
+              questions straight to WhatsApp before the office opens.
             </p>
 
             <div class="split split--even" style="margin-top:0.5rem;">
               <ul class="checklist checklist--bad">
-                <li>Inquiries arrive while you sleep — and wait until morning</li>
-                <li>Price questions answered one message at a time</li>
+                <li>Messages arrive at night and wait until morning</li>
+                <li>Price questions answered one by one</li>
                 <li>Orders lost to whoever replies faster</li>
-                <li>Holidays and power cuts close the shop completely</li>
+                <li>Holidays and power cuts close the shop</li>
               </ul>
               <ul class="checklist">
-                <li>Catalogue and prices published once, visible everywhere</li>
-                <li>Order forms and WhatsApp flow capture intent instantly</li>
-                <li>MTN, Airtel, or M-Pesa details ready at checkout</li>
-                <li>Sales continue through nights, weekends, and travel</li>
+                <li>Catalogue and prices published once, visible to all</li>
+                <li>Forms and WhatsApp capture the request at once</li>
+                <li>MTN, Airtel or M-Pesa details ready at the point of sale</li>
+                <li>Sales keep going at night, on weekends and while you travel</li>
               </ul>
             </div>
 
             <div class="callout">
-              <h4>Built for how East Africa actually shops</h4>
+              <h4>Built for how East Africa shops</h4>
               <p>
-                Mobile money first — MTN, Airtel, M-Pesa — with WhatsApp as the
-                conversation layer. No app download, no account creation, no friction
-                between intent and payment.
+                Mobile money first — MTN, Airtel or M-Pesa — with WhatsApp as the
+                conversation layer. No app download, no account to create, and nothing
+                standing between a buyer and payment.
               </p>
             </div>
           </div>
@@ -206,35 +243,35 @@
         <div class="split">
           <div class="reveal">
             <p class="chapter-no">CHAPTER 03</p>
-            <h2>Trust &amp; credibility</h2>
+            <h2>Proof that you are real</h2>
           </div>
 
           <div class="prose reveal">
             <p>
-              Before anyone transfers money to a business they have not met, they verify.
-              They search the name, look for a website, read what the site says about
-              delivery, returns, and location — and then decide whether you are real.
+              Before anyone sends money to a business they have not met, they check.
+              They search the name, look for a website, read about delivery, location
+              and returns — and then decide if you are real.
             </p>
             <p>
-              High-value clients do this the most. A school ordering printing in bulk, a
-              publisher funding a print run, a company retaining services for a year —
-              these buyers will <strong>always</strong> check. A clean website with a
-              physical address, real work, clear pricing, and a named person behind it
-              answers every question before it is asked. A profile link that leads to
-              nothing raises the exact doubt you cannot undo.
+              Bigger buyers check the most. A school ordering printing in bulk, a
+              publisher paying for a print run, a company hiring a studio for a year —
+              they will <strong>always</strong> look. A clean site with a real address,
+              real work, clear prices and a named person behind it answers those
+              questions before they are asked. A bio link that leads nowhere raises the
+              exact doubt you cannot undo.
             </p>
             <p>
-              Credibility is not decoration. It is the difference between a visitor who
-              messages you with purchase intent and one who closes the tab and searches
-              for someone who looks more established.
+              Trust is not decoration. It is the difference between someone who messages
+              you ready to buy and someone who closes the tab to look for a business
+              that seems more established.
             </p>
 
             <div class="callout">
               <h4>What buyers look for in the first 10 seconds</h4>
               <p>
-                What you sell, where you operate, proof you have done it before, a way to
-                reach a human, and signs the business still exists. A website answers all
-                five on one screen.
+                What you sell, where you work, proof you have done it before, a way to
+                reach a person, and signs that the business is still open. A website
+                answers all five on one screen.
               </p>
             </div>
           </div>
@@ -247,11 +284,10 @@
       <div class="wrap">
         <div class="section-head">
           <p class="eyebrow eyebrow--line">Chapter 04</p>
-          <h2>Speed &amp; conversion</h2>
+          <h2>Fast pages, clear answers</h2>
           <p class="muted">
-            Platform templates are built for platforms: heavy, cluttered, and slow.
-            A focused single-page build is engineered for one job — turning a visitor
-            into a customer.
+            Template sites are built for platforms: heavy, crowded and slow. We build
+            for one job — turning a visitor into a customer.
           </p>
         </div>
 
@@ -259,21 +295,21 @@
           <article class="compare-box reveal">
             <h4><span class="pill">Rented template</span></h4>
             <ul class="checklist checklist--bad">
-              <li>3–8 MB of template scripts before anything renders</li>
-              <li>Generic layout shared with a thousand other pages</li>
-              <li>Every scroll stalls on mid-range phones and 3G</li>
-              <li>Five clicks from landing to your WhatsApp number</li>
-              <li>Competing links and ads pull visitors away</li>
+              <li>Pages that load slowly on mobile data</li>
+              <li>The same layout seen on thousands of other sites</li>
+              <li>Visitors tap away before the page settles</li>
+              <li>Five taps from the first screen to your WhatsApp number</li>
+              <li>Ads and extra links pull visitors away</li>
             </ul>
           </article>
 
           <article class="compare-box compare-box--dark reveal">
             <h4><span class="pill">RoamGrid build</span></h4>
             <ul class="checklist">
-              <li>First paint in about a second, even on mobile data</li>
-              <li>Layout drawn for your content and your offer</li>
-              <li>One primary action, visible without scrolling</li>
-              <li>WhatsApp and call buttons one tap from anywhere</li>
+              <li>Pages that open quickly, even on mobile data</li>
+              <li>A layout made for your content and your offer</li>
+              <li>One main action, visible without scrolling</li>
+              <li>Call and WhatsApp buttons one tap from anywhere</li>
               <li>Nothing on the page competes with your goal</li>
             </ul>
           </article>
@@ -281,10 +317,10 @@
 
         <div class="prose center-x" style="margin-top:2rem;">
           <p>
-            <strong>The conversion math is brutal.</strong> A page that takes six seconds
-            to load on a mid-tier Android can lose more than half its visitors before a
-            single price is read. Speed is not a technical vanity metric — it is the
-            top of your sales funnel.
+            <strong>Slow pages cost sales.</strong> A page that takes six seconds to
+            open on a mid-range Android can lose more than half its visitors before
+            they read a single price. Speed is not a technical score — it is the first
+            step of your sales.
           </p>
         </div>
       </div>
@@ -294,11 +330,11 @@
     <section class="section" id="calculator">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow eyebrow--line">Chapter 05 &middot; Interactive</p>
-          <h2>What is not having a website costing you?</h2>
+          <p class="eyebrow eyebrow--line">Chapter 05 &middot; Try it</p>
+          <h2>What is a missing website costing you?</h2>
           <p class="muted">
-            Move the sliders to match your business. The estimate updates live in your
-            selected currency — including the yearly total you are leaving on the table.
+            Move the sliders to match your business. The estimate updates as you go, in
+            the currency you picked in the header.
           </p>
         </div>
 
@@ -353,7 +389,7 @@
             <p class="calc-caption">
               Estimate only: lost leads = enquiries &times; share you cannot reach;
               revenue = lost leads &times; order value &times; close rate. Figures
-              display in your header currency at current rates.
+              show in your header currency at the current rate.
             </p>
             <a class="btn btn--on-dark" href="contact.html">Recover these leads &rarr;</a>
           </div>
@@ -368,9 +404,9 @@
           <div>
             <h2>Ownership starts with one domain.</h2>
             <p>
-              Packages begin at <span data-usd="150">$150</span> — less than the monthly
-              revenue most businesses lose to a missing website. Get a scope and a
-              launch date within one business day.
+              Packages begin at <span data-usd="146">$146</span> — often less than the
+              sales a missing site loses in a month. Send a brief and get a scope and a
+              start date within one working day.
             </p>
           </div>
           <div class="btn-row">
@@ -387,10 +423,10 @@
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="assets/roamgrid-logo-white.png" alt="RoamGrid Digital Studio" class="logo-img" loading="lazy">
+          <img src="assets/roamgrid-logo-white.png" alt="RoamGrid Digital Studio" class="logo-img" width="440" height="128" loading="lazy" decoding="async">
           <p>
-            Handcrafted digital infrastructure for growing brands —
-            designed, engineered, and maintained from East Africa for the world.
+            Built for clarity &amp; growth. We design and build websites for
+            businesses, schools, authors and hospitality venues, wherever they are.
           </p>
         </div>
 
@@ -398,6 +434,7 @@
           <h4>Pages</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="why-you-need-a-website.html">Why a Website</a></li>
             <li><a href="pricing.html">Pricing</a></li>
             <li><a href="contact.html">Contact</a></li>
@@ -410,7 +447,7 @@
             <li><a href="pricing.html#tiers">Single-Page Launch</a></li>
             <li><a href="pricing.html#tiers">Full Brand &amp; Web</a></li>
             <li><a href="pricing.html#tiers">Custom Web App</a></li>
-            <li><a href="pricing.html#calculator">FX Calculator</a></li>
+            <li><a href="pricing.html#calculator">Currency Converter</a></li>
           </ul>
         </div>
 
@@ -419,7 +456,7 @@
           <ul>
             <li><a href="contact.html">WhatsApp Booking</a></li>
             <li><a href="https://wa.me/256744498583?text=Hello%20RoamGrid%20Digital%20Studio%2C%20I%27d%20like%20a%20quote." data-wa data-wa-text="Hello RoamGrid Digital Studio, I'd like a quote. I found you via {page}." target="_blank" rel="noopener">Direct WhatsApp chat</a></li>
-            <li><a href="mailto:roamgrid.studio@gmail.com">roamgrid.studio@gmail.com</a></li>
+            <li><a href="mailto:hello@roamgrid.co">hello@roamgrid.co</a></li>
             <li><a href="https://instagram.com/offbang.sk" target="_blank" rel="noopener">Instagram &middot; @offbang.sk</a></li>
             <li><a href="https://x.com/offbang.sk" target="_blank" rel="noopener">X &middot; @offbang.sk</a></li>
           </ul>
@@ -427,8 +464,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; <span data-year>2026</span> RoamGrid Digital Studio</span>
-        <span>Built lean &middot; <a href="sitemap.xml">Sitemap</a> &middot; <a href="robots.txt">Robots</a></span>
+        <span>&copy; <span data-year>2026</span> RoamGrid Digital Studio &middot; roamgrid.co</span>
       </div>
     </div>
   </footer>
