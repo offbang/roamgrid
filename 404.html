@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found — RoamGrid Digital Studio</title>
+  <meta name="description" content="This page could not be found. Head back to RoamGrid Digital Studio, view example work, or get in touch.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F7F4EE">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RoamGrid Digital Studio">
+  <meta property="og:title" content="Page not found — RoamGrid Digital Studio">
+  <meta property="og:description" content="This page could not be found. Head back home, view example work, or get in touch.">
+  <meta property="og:image" content="https://roamgrid.co/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Page not found — RoamGrid Digital Studio">
+  <meta name="twitter:description" content="This page could not be found. Head back home, view example work, or get in touch.">
+  <meta name="twitter:image" content="https://roamgrid.co/assets/og-image.png">
+  <link rel="icon" href="/assets/roamgrid-favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/style.css?v=7">
+  <script>
+    /* Apply the saved color theme before first paint (engine in /js/main.js). */
+    try {
+      if (localStorage.getItem("rg-theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="not-found">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================ HEADER ============ -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="RoamGrid Digital Studio — home">
+        <img src="/assets/logo.svg" alt="RoamGrid Digital Studio" class="logo-img" width="440" height="128"
+             fetchpriority="high" onerror="this.onerror=null;this.src='/assets/roamgrid-logo-black.png';">
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="/why-you-need-a-website.html">Why a Website</a>
+        <a href="/about.html">About</a>
+        <a href="/pricing.html">Pricing</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <button class="theme-toggle" id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch to dark mode">
+          <span class="theme-toggle__track" aria-hidden="true"><span class="theme-toggle__knob"></span></span>
+          <span class="theme-toggle__label" aria-hidden="true">Dark</span>
+        </button>
+        <a class="btn btn--sm" href="/contact.html">Start a Project</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section notfound">
+      <div class="wrap wrap--narrow notfound__inner">
+        <div class="notfound__card reveal">
+          <p class="eyebrow eyebrow--line">404 &mdash; Page not found</p>
+          <h1>Looks like this page moved.</h1>
+          <p class="lede">
+            No worries&mdash;head back home or check out our work and contact options
+            below.
+          </p>
+          <div class="btn-row notfound__actions">
+            <a class="btn" href="/">Back to Home</a>
+            <a class="btn btn--ghost" href="/#work">View Work</a>
+            <a class="btn btn--ghost" href="/about.html">About</a>
+            <a class="btn btn--ghost" href="/contact.html">Contact</a>
+          </div>
+          <p class="small muted notfound__direct">
+            Or email <a href="mailto:hello@roamgrid.co">hello@roamgrid.co</a>
+            &middot;
+            <a href="https://wa.me/256744498583?text=Hello%20RoamGrid%20Digital%20Studio%2C%20I%27d%20like%20a%20quote." target="_blank" rel="noopener">WhatsApp +256 744 498583</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================ FOOTER =========== -->
+  <footer class="site-footer notfound__footer">
+    <div class="wrap">
+      <div class="footer-bottom notfound__footer-row">
+        <span>&copy; <span data-year>2026</span> RoamGrid Digital Studio &middot; <a href="/">roamgrid.co</a></span>
+        <a href="/">Back to home &rarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
