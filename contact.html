@@ -4,9 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact &amp; Booking — RoamGrid Digital Studio</title>
-  <meta name="description" content="Start a project with RoamGrid Digital Studio. Book directly on WhatsApp with a pre-formatted brief, send an inquiry form, or pay with MTN, Airtel, or M-Pesa mobile money.">
+  <meta name="description" content="Start a project with RoamGrid Digital Studio. Answer six short questions, message on WhatsApp, or email hello@roamgrid.co. We reply within one working day.">
+  <link rel="canonical" href="https://roamgrid.co/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RoamGrid Digital Studio">
+  <meta property="og:title" content="Contact &amp; Booking — RoamGrid Digital Studio">
+  <meta property="og:description" content="Send a brief on WhatsApp, fill the inquiry form, or email hello@roamgrid.co. We reply within one working day.">
+  <meta property="og:url" content="https://roamgrid.co/contact.html">
+  <meta property="og:image" content="https://roamgrid.co/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact &amp; Booking — RoamGrid Digital Studio">
+  <meta name="twitter:description" content="Send a brief on WhatsApp, fill the inquiry form, or email hello@roamgrid.co. We reply within one working day.">
+  <meta name="twitter:image" content="https://roamgrid.co/assets/og-image.png">
+  <meta name="theme-color" content="#F7F4EE">
   <link rel="icon" href="assets/roamgrid-favicon.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=6">
   <script>
     /* Apply the saved color theme before first paint (engine in js/main.js). */
     try {
@@ -17,18 +34,45 @@
   </script>
 </head>
 <body data-page="contact">
+  <div class="page-loader" id="page-loader" role="status" aria-label="Loading RoamGrid Digital Studio" style="position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;background:#F7F4EE;">
+    <img src="assets/roamgrid-logo-black.png" alt="RoamGrid Digital Studio" width="250" height="73">
+    <span class="page-loader__bar" aria-hidden="true"></span>
+  </div>
+  <script>
+    /* Dismiss the loader: after load + a short minimum show time, with a hard timeout. */
+    (function () {
+      var l = document.getElementById("page-loader");
+      if (!l) return;
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce) { if (l.parentNode) l.parentNode.removeChild(l); return; }
+      var start = Date.now(), done = false;
+      function hide() {
+        if (done) return;
+        done = true;
+        var wait = Math.max(0, 500 - (Date.now() - start));
+        setTimeout(function () {
+          l.classList.add("is-done");
+          setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 500);
+        }, wait);
+      }
+      if (document.readyState === "complete") hide();
+      else window.addEventListener("load", hide, { once: true });
+      setTimeout(hide, 2200);
+    })();
+  </script>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ============================================ HEADER ============ -->
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html" aria-label="RoamGrid Digital Studio — home">
-        <img src="assets/logo.svg" alt="RoamGrid Digital Studio" class="logo-img"
-             onerror="this.onerror=null;this.src='assets/roamgrid-logo-black.png';">
+        <img src="assets/logo.svg" alt="RoamGrid Digital Studio" class="logo-img" width="440" height="128"
+             fetchpriority="high" onerror="this.onerror=null;this.src='assets/roamgrid-logo-black.png';">
       </a>
 
       <nav class="nav" id="site-nav" aria-label="Primary">
         <a href="why-you-need-a-website.html">Why a Website</a>
+        <a href="about.html">About</a>
         <a href="pricing.html">Pricing</a>
         <a href="contact.html" aria-current="page">Contact</a>
       </nav>
@@ -63,11 +107,12 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy reveal">
-          <p class="eyebrow eyebrow--line">Replies within one business day</p>
+          <p class="eyebrow eyebrow--line">Replies within one working day</p>
           <h1>Start the conversation</h1>
           <p class="lede">
-            Two ways in: book a direct WhatsApp chat with your brief already typed out,
-            or fill the inquiry form and we come back with scope, price, and start dates.
+            Two ways in: send a WhatsApp chat with your brief already typed out, or
+            answer six short questions and we come back with a scope, a price and start
+            dates.
           </p>
           <div class="btn-row">
             <a class="btn" href="https://wa.me/256744498583?text=Hello%20RoamGrid%20Digital%20Studio%2C%20I%27d%20like%20to%20discuss%20a%20project."
@@ -82,7 +127,7 @@
           <p class="eyebrow">Availability</p>
           <p class="hero-note">
             <span class="dot-live" aria-hidden="true"></span>
-            <span><strong>2 build slots open</strong> for this month. Rush work quoted on request.</span>
+            <span><strong>2 build slots open</strong> this month. Rush work quoted on request.</span>
           </p>
           <div class="contact-line">
             <span class="k">Hours</span>
@@ -90,7 +135,7 @@
           </div>
           <div class="contact-line">
             <span class="k">Email</span>
-            <a href="mailto:roamgrid.studio@gmail.com">roamgrid.studio@gmail.com</a>
+            <a href="mailto:hello@roamgrid.co">hello@roamgrid.co</a>
           </div>
           <div class="contact-line">
             <span class="k">Social</span>
@@ -103,25 +148,201 @@
     <!-- ======================================== CONTACT ============ -->
     <section class="section" id="inquiry">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head center-x text-center">
           <p class="eyebrow eyebrow--line">Direct booking &amp; inquiry</p>
-          <h2>Tell us what you are building</h2>
+          <h2>Tell me what you are building</h2>
+          <p class="muted">
+            Six short questions, one at a time. Press Enter to move ahead, or use Back
+            to change an answer. Your details go straight to hello@roamgrid.co.
+          </p>
         </div>
 
-        <div class="contact-grid">
-          <!-- Left: direct channels -->
-          <div>
-            <div class="contact-card reveal">
-              <p class="eyebrow">WhatsApp booking</p>
-              <h3>Fastest route to a quote</h3>
-              <p class="small muted">
-                The button opens a chat with your project details pre-formatted —
-                business name, what you need, and the package you looked at.
-              </p>
-              <a class="btn btn--block"
-                 href="https://wa.me/256744498583?text=Hello%20RoamGrid%20Digital%20Studio%2C%20I%27d%20like%20a%20quote."
-                 data-wa
-                 data-wa-text="Hello RoamGrid Digital Studio — project inquiry
+        <div class="contact-card stepform-card reveal">
+          <form id="inquiry-form" class="stepform" novalidate data-endpoint="">
+            <div class="stepform__top">
+              <span class="stepform__counter" data-step-counter>Step 1 of 6</span>
+              <div class="stepform__progress" role="progressbar" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1" aria-label="Form progress">
+                <span class="stepform__bar" data-step-bar style="width:16.6667%"></span>
+              </div>
+            </div>
+
+            <select id="f-package" name="package" hidden aria-hidden="true" tabindex="-1">
+              <option value="">Not sure yet</option>
+              <option value="Single-Page Launch">Single-Page Launch — from $146</option>
+              <option value="Full Brand &amp; Web Package">Full Brand &amp; Web Package — from $352</option>
+              <option value="Custom Web App &amp; E-Commerce">Custom Web App &amp; E-Commerce — from $725</option>
+            </select>
+
+            <div class="stepform__viewport" data-step-viewport>
+              <!-- Step 1 -->
+              <fieldset class="stepform__step" data-step="1">
+                <legend>What's your name?</legend>
+                <div class="field">
+                  <label for="f-name">Your name *</label>
+                  <input type="text" id="f-name" name="name" autocomplete="name" placeholder="Jane Achieng" required>
+                </div>
+                <p class="stepform__error" data-error-for="1" role="alert"></p>
+                <div class="stepform__nav">
+                  <button class="btn btn--ghost" type="button" data-step-back hidden>Back</button>
+                  <button class="btn" type="button" data-step-next>Next</button>
+                </div>
+              </fieldset>
+
+              <!-- Step 2 -->
+              <fieldset class="stepform__step" data-step="2" hidden>
+                <legend>What's the best email to reach you?</legend>
+                <div class="field">
+                  <label for="f-email">Email *</label>
+                  <input type="email" id="f-email" name="email" autocomplete="email" placeholder="you@business.co.ug" inputmode="email" required>
+                </div>
+                <p class="stepform__error" data-error-for="2" role="alert"></p>
+                <div class="stepform__nav">
+                  <button class="btn btn--ghost" type="button" data-step-back>Back</button>
+                  <button class="btn" type="button" data-step-next>Next</button>
+                </div>
+              </fieldset>
+
+              <!-- Step 3 -->
+              <fieldset class="stepform__step" data-step="3" hidden>
+                <legend>What's your WhatsApp or phone number?</legend>
+                <p class="stepform__hint">Optional. Add it if you would rather talk on WhatsApp.</p>
+                <div class="field">
+                  <label for="f-phone">Phone number</label>
+                  <input type="tel" id="f-phone" name="phone" autocomplete="tel" placeholder="+256 744 498583" inputmode="tel">
+                </div>
+                <p class="stepform__error" data-error-for="3" role="alert"></p>
+                <div class="stepform__nav">
+                  <button class="btn btn--ghost" type="button" data-step-back>Back</button>
+                  <button class="btn" type="button" data-step-next>Next</button>
+                </div>
+              </fieldset>
+
+              <!-- Step 4 -->
+              <fieldset class="stepform__step" data-step="4" hidden>
+                <legend>What are you looking to build?</legend>
+                <p class="stepform__hint" data-package-note hidden></p>
+                <div class="option-grid">
+                  <label class="option-card">
+                    <input type="radio" name="project" value="Business Website" required>
+                    <span class="option-card__dot" aria-hidden="true"></span>
+                    <span>Business Website</span>
+                  </label>
+                  <label class="option-card">
+                    <input type="radio" name="project" value="School Website">
+                    <span class="option-card__dot" aria-hidden="true"></span>
+                    <span>School Website</span>
+                  </label>
+                  <label class="option-card">
+                    <input type="radio" name="project" value="Author / Portfolio Site">
+                    <span class="option-card__dot" aria-hidden="true"></span>
+                    <span>Author / Portfolio Site</span>
+                  </label>
+                  <label class="option-card">
+                    <input type="radio" name="project" value="Hospitality / Booking Site">
+                    <span class="option-card__dot" aria-hidden="true"></span>
+                    <span>Hospitality / Booking Site</span>
+                  </label>
+                  <label class="option-card">
+                    <input type="radio" name="project" value="Other">
+                    <span class="option-card__dot" aria-hidden="true"></span>
+                    <span>Other</span>
+                  </label>
+                </div>
+                <p class="stepform__error" data-error-for="4" role="alert"></p>
+                <div class="stepform__nav">
+                  <button class="btn btn--ghost" type="button" data-step-back>Back</button>
+                  <button class="btn" type="button" data-step-next>Next</button>
+                </div>
+              </fieldset>
+
+              <!-- Step 5 -->
+              <fieldset class="stepform__step" data-step="5" hidden>
+                <legend>What's your rough budget range or timeline?</legend>
+                <p class="stepform__hint">Pick the closest fit. Add timeline details in the next step.</p>
+                <div class="option-grid">
+                  <label class="option-card">
+                    <input type="radio" name="budget" value="Under $200">
+                    <span class="option-card__dot" aria-hidden="true"></span>
+                    <span>Under $200</span>
+                  </label>
+                  <label class="option-card">
+                    <input type="radio" name="budget" value="$200 – $400">
+                    <span class="option-card__dot" aria-hidden="true"></span>
+                    <span>$200 – $400</span>
+                  </label>
+                  <label class="option-card">
+                    <input type="radio" name="budget" value="$400 – $800">
+                    <span class="option-card__dot" aria-hidden="true"></span>
+                    <span>$400 – $800</span>
+                  </label>
+                  <label class="option-card">
+                    <input type="radio" name="budget" value="$800+">
+                    <span class="option-card__dot" aria-hidden="true"></span>
+                    <span>$800+</span>
+                  </label>
+                  <label class="option-card">
+                    <input type="radio" name="budget" value="Prefer to discuss">
+                    <span class="option-card__dot" aria-hidden="true"></span>
+                    <span>Prefer to discuss</span>
+                  </label>
+                </div>
+                <p class="stepform__error" data-error-for="5" role="alert"></p>
+                <div class="stepform__nav">
+                  <button class="btn btn--ghost" type="button" data-step-back>Back</button>
+                  <button class="btn" type="button" data-step-next>Next</button>
+                </div>
+              </fieldset>
+
+              <!-- Step 6 -->
+              <fieldset class="stepform__step" data-step="6" hidden>
+                <legend>Tell me a little about your project.</legend>
+                <div class="field">
+                  <label for="f-message">Your project *</label>
+                  <textarea id="f-message" name="message" placeholder="A shop site for our hardware store — catalogue, WhatsApp orders and mobile money notes. Ideally live before month-end." required></textarea>
+                </div>
+                <label class="checkbox-line" for="f-consent">
+                  <input type="checkbox" id="f-consent" name="consent" checked>
+                  <span>Reply to me on WhatsApp or email about this inquiry. No mailing lists, ever.</span>
+                </label>
+                <p class="stepform__error" data-error-for="6" role="alert"></p>
+                <div class="stepform__nav">
+                  <button class="btn btn--ghost" type="button" data-step-back>Back</button>
+                  <button class="btn" type="submit">Send inquiry</button>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="stepform__done" data-step-done hidden tabindex="-1">
+              <p class="eyebrow">Brief received</p>
+              <h3>Thank you — your brief is in.</h3>
+              <p class="muted" data-done-text>I reply within one working day. If you want to add something now, message me directly.</p>
+              <div class="stepform__done-links">
+                <a class="btn" href="mailto:hello@roamgrid.co">Email hello@roamgrid.co</a>
+                <a class="btn btn--ghost"
+                   href="https://wa.me/256744498583?text=Hello%20RoamGrid%20Digital%20Studio%2C%20I%20just%20sent%20an%20inquiry%20through%20the%20website."
+                   data-wa
+                   data-wa-text="Hello RoamGrid Digital Studio, I just sent an inquiry through the website ({page})."
+                   target="_blank" rel="noopener">WhatsApp +256 744 498583</a>
+              </div>
+              <button class="link-arrow stepform__again" type="button" data-step-reset>Send another brief &rarr;</button>
+            </div>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="grid grid--2 inquiry-extra">
+          <div class="contact-card reveal">
+            <p class="eyebrow">WhatsApp booking</p>
+            <h3>Fastest way to a quote</h3>
+            <p class="small muted">
+              The button opens WhatsApp with your project details already typed in —
+              business name, what you need and the package you looked at.
+            </p>
+            <a class="btn btn--block"
+               href="https://wa.me/256744498583?text=Hello%20RoamGrid%20Digital%20Studio%2C%20I%27d%20like%20a%20quote."
+               data-wa
+               data-wa-text="Hello RoamGrid Digital Studio — project inquiry
 
 Business: 
 Location: 
@@ -130,94 +351,22 @@ Package of interest:
 Ideal launch date: 
 
 Found you via: {page}"
-                 target="_blank" rel="noopener">Open WhatsApp chat</a>
-              <p class="small muted mono">+256 744 498583 &middot; Mon–Sat, 08:00–18:00 EAT</p>
-            </div>
-
-            <div class="contact-card reveal">
-              <p class="eyebrow">Payment methods</p>
-              <h3>Pay how you already pay</h3>
-              <div class="pay-badges">
-                <span class="pay-badge"><i aria-hidden="true"></i>MTN Mobile Money</span>
-                <span class="pay-badge"><i aria-hidden="true"></i>Airtel Money</span>
-                <span class="pay-badge"><i aria-hidden="true"></i>M-Pesa</span>
-              </div>
-              <p class="small muted">
-                Deposit terms: 50% to begin, 50% at launch. Custom applications bill
-                against milestones. Invoices issued in USD, payable in your local currency.
-              </p>
-            </div>
-
+               target="_blank" rel="noopener">Open WhatsApp chat</a>
+            <p class="small muted mono">+256 744 498583 &middot; Mon–Sat, 08:00–18:00 EAT</p>
           </div>
 
-          <!-- Right: inquiry form -->
           <div class="contact-card reveal">
-            <p class="eyebrow">Inquiry form</p>
-            <h3>Send a brief</h3>
+            <p class="eyebrow">Payment methods</p>
+            <h3>Pay how you already pay</h3>
+            <div class="pay-badges">
+              <span class="pay-badge"><i aria-hidden="true"></i>MTN Mobile Money</span>
+              <span class="pay-badge"><i aria-hidden="true"></i>Airtel Money</span>
+              <span class="pay-badge"><i aria-hidden="true"></i>M-Pesa</span>
+            </div>
             <p class="small muted">
-              Works as a plain form — wire it to Web3Forms or Formspree via the
-              <span class="mono">data-endpoint</span> attribute on the form, or leave it
-              as-is and the brief continues in WhatsApp.
+              50% to begin and 50% at launch. Custom apps are billed against agreed
+              milestones. Invoices are in USD, and you can pay in your local currency.
             </p>
-
-            <form id="inquiry-form" novalidate data-endpoint="">
-              <div class="form-grid-2">
-                <div class="field">
-                  <label for="f-name">Your name *</label>
-                  <input type="text" id="f-name" name="name" autocomplete="name" placeholder="Jane Achieng" required>
-                </div>
-                <div class="field">
-                  <label for="f-email">Email *</label>
-                  <input type="email" id="f-email" name="email" autocomplete="email" placeholder="you@business.co.ug" required>
-                </div>
-              </div>
-
-              <div class="form-grid-2">
-                <div class="field">
-                  <label for="f-business">Business / project</label>
-                  <input type="text" id="f-business" name="business" placeholder="Ntinda Hardware Store">
-                </div>
-                <div class="field">
-                  <label for="f-phone">WhatsApp number</label>
-                  <input type="tel" id="f-phone" name="phone" autocomplete="tel" placeholder="+256 744 498583">
-                </div>
-              </div>
-
-              <div class="form-grid-2">
-                <div class="field">
-                  <label for="f-package">Package of interest</label>
-                  <select id="f-package" name="package">
-                    <option value="">Not sure yet</option>
-                    <option value="Single-Page Launch">Single-Page Launch — from $150</option>
-                    <option value="Full Brand &amp; Web Package">Full Brand &amp; Web Package — from $350</option>
-                    <option value="Custom Web App &amp; E-Commerce">Custom Web App &amp; E-Commerce — from $750</option>
-                  </select>
-                </div>
-                <div class="field">
-                  <label for="f-budget">Budget range</label>
-                  <select id="f-budget" name="budget">
-                    <option value="">Prefer to discuss</option>
-                    <option value="Under $200">Under $200</option>
-                    <option value="$200 – $400">$200 – $400</option>
-                    <option value="$400 – $800">$400 – $800</option>
-                    <option value="$800+">$800+</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="field">
-                <label for="f-message">What do you need? *</label>
-                <textarea id="f-message" name="message" placeholder="A shop site for our hardware store in Ntinda — catalogue, WhatsApp orders, and mobile money instructions. Ideally live before month-end." required></textarea>
-              </div>
-
-              <label class="checkbox-line" for="f-consent">
-                <input type="checkbox" id="f-consent" name="consent" checked>
-                <span>Reply to me on WhatsApp or email about this inquiry. No mailing lists, ever.</span>
-              </label>
-
-              <button class="btn btn--block" type="submit">Send inquiry</button>
-              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-            </form>
           </div>
         </div>
       </div>
@@ -228,29 +377,29 @@ Found you via: {page}"
       <div class="wrap">
         <div class="section-head">
           <p class="eyebrow eyebrow--line">What happens next</p>
-          <h2>From first message to launch date</h2>
+          <h2>From first message to launch</h2>
         </div>
 
         <div class="grid grid--4">
           <article class="service-card reveal">
             <span class="idx">01</span>
             <h3>We reply</h3>
-            <p>Within one business day with clarifying questions — or a scope if your brief was already clear.</p>
+            <p>Within one working day. We ask a few questions, or send a scope if your brief was already clear.</p>
           </article>
           <article class="service-card reveal">
             <span class="idx">02</span>
             <h3>Fixed quote</h3>
-            <p>Scope, price in your currency, timeline, and milestone schedule — in writing before anything starts.</p>
+            <p>Scope, price in your currency, timeline and payment stages — in writing before anything starts.</p>
           </article>
           <article class="service-card reveal">
             <span class="idx">03</span>
             <h3>Build &amp; review</h3>
-            <p>Design first, then build. You review on a staging link with two structured feedback rounds included.</p>
+            <p>Design first, then the build. You review on a test link and get two rounds of changes.</p>
           </article>
           <article class="service-card reveal">
             <span class="idx">04</span>
             <h3>Launch &amp; handover</h3>
-            <p>We ship, verify on real devices, and hand over logins, docs, and a training recording.</p>
+            <p>We launch, check on real phones, and hand over your logins, written notes and a short training recording.</p>
           </article>
         </div>
       </div>
@@ -263,13 +412,13 @@ Found you via: {page}"
           <div>
             <h2>Still weighing it up?</h2>
             <p>
-              Read <a href="why-you-need-a-website.html" style="color:var(--on-dark);">why a website earns its keep</a>
-              — it is the quickest way to see if a build pays for itself.
+              Read <a href="why-you-need-a-website.html" style="color:var(--on-dark);">why a website pays for itself</a>
+              — it takes about two minutes.
             </p>
           </div>
           <div class="btn-row">
             <a class="btn btn--on-dark" href="pricing.html">See Pricing</a>
-            <a class="btn btn--ghost-on-dark" href="contact.html#form">Send a Brief</a>
+            <a class="btn btn--ghost-on-dark" href="contact.html#inquiry">Send a Brief</a>
           </div>
         </div>
       </div>
@@ -281,10 +430,10 @@ Found you via: {page}"
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="assets/roamgrid-logo-white.png" alt="RoamGrid Digital Studio" class="logo-img" loading="lazy">
+          <img src="assets/roamgrid-logo-white.png" alt="RoamGrid Digital Studio" class="logo-img" width="440" height="128" loading="lazy" decoding="async">
           <p>
-            Handcrafted digital infrastructure for growing brands —
-            designed, engineered, and maintained from East Africa for the world.
+            Built for clarity &amp; growth. We design and build websites for
+            businesses, schools, authors and hospitality venues, wherever they are.
           </p>
         </div>
 
@@ -292,6 +441,7 @@ Found you via: {page}"
           <h4>Pages</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="why-you-need-a-website.html">Why a Website</a></li>
             <li><a href="pricing.html">Pricing</a></li>
             <li><a href="contact.html">Contact</a></li>
@@ -304,7 +454,7 @@ Found you via: {page}"
             <li><a href="pricing.html#tiers">Single-Page Launch</a></li>
             <li><a href="pricing.html#tiers">Full Brand &amp; Web</a></li>
             <li><a href="pricing.html#tiers">Custom Web App</a></li>
-            <li><a href="pricing.html#calculator">FX Calculator</a></li>
+            <li><a href="pricing.html#calculator">Currency Converter</a></li>
           </ul>
         </div>
 
@@ -313,7 +463,7 @@ Found you via: {page}"
           <ul>
             <li><a href="contact.html">WhatsApp Booking</a></li>
             <li><a href="https://wa.me/256744498583?text=Hello%20RoamGrid%20Digital%20Studio%2C%20I%27d%20like%20a%20quote." data-wa data-wa-text="Hello RoamGrid Digital Studio, I'd like a quote. I found you via {page}." target="_blank" rel="noopener">Direct WhatsApp chat</a></li>
-            <li><a href="mailto:roamgrid.studio@gmail.com">roamgrid.studio@gmail.com</a></li>
+            <li><a href="mailto:hello@roamgrid.co">hello@roamgrid.co</a></li>
             <li><a href="https://instagram.com/offbang.sk" target="_blank" rel="noopener">Instagram &middot; @offbang.sk</a></li>
             <li><a href="https://x.com/offbang.sk" target="_blank" rel="noopener">X &middot; @offbang.sk</a></li>
           </ul>
@@ -321,8 +471,7 @@ Found you via: {page}"
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; <span data-year>2026</span> RoamGrid Digital Studio</span>
-        <span>Built lean &middot; <a href="sitemap.xml">Sitemap</a> &middot; <a href="robots.txt">Robots</a></span>
+        <span>&copy; <span data-year>2026</span> RoamGrid Digital Studio &middot; roamgrid.co</span>
       </div>
     </div>
   </footer>
