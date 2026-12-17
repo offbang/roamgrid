@@ -1,5 +1,5 @@
 # robots.txt — RoamGrid Digital Studio
-# https://roamgrid.studio/
+# https://roamgrid.co/
 
 User-agent: *
 Allow: /
@@ -23,4 +23,4 @@ Disallow: /*.json$
 Disallow: /*.log$
 Disallow: /tmp/
 
-Sitemap: https://roamgrid.studio/sitemap.xml
+Sitemap: https://roamgrid.co/sitemap.xml
