@@ -3,10 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RoamGrid Digital Studio — Handcrafted Digital Infrastructure for Growing Brands</title>
-  <meta name="description" content="RoamGrid Digital Studio builds fast, high-trust websites for growing brands across East Africa and beyond. Handcrafted design, performance engineering, and clear pricing in your currency.">
+  <title>RoamGrid Digital Studio — Built for clarity &amp; growth</title>
+  <meta name="description" content="RoamGrid Digital Studio builds clear, fast websites for businesses, schools, authors and hospitality venues. Fixed prices, straight answers, and one studio from first call to launch.">
+  <link rel="canonical" href="https://roamgrid.co/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RoamGrid Digital Studio">
+  <meta property="og:title" content="RoamGrid Digital Studio — Built for clarity &amp; growth">
+  <meta property="og:description" content="Clear, fast websites for businesses, schools, authors and hospitality venues. Fixed prices and straight answers.">
+  <meta property="og:url" content="https://roamgrid.co/">
+  <meta property="og:image" content="https://roamgrid.co/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RoamGrid Digital Studio — Built for clarity &amp; growth">
+  <meta name="twitter:description" content="Clear, fast websites for businesses, schools, authors and hospitality venues. Fixed prices and straight answers.">
+  <meta name="twitter:image" content="https://roamgrid.co/assets/og-image.png">
+  <meta name="theme-color" content="#F7F4EE">
   <link rel="icon" href="assets/roamgrid-favicon.png" type="image/png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=6">
   <script>
     /* Apply the saved color theme before first paint (engine in js/main.js). */
     try {
@@ -17,18 +34,45 @@
   </script>
 </head>
 <body data-page="home">
+  <div class="page-loader" id="page-loader" role="status" aria-label="Loading RoamGrid Digital Studio" style="position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;background:#F7F4EE;">
+    <img src="assets/roamgrid-logo-black.png" alt="RoamGrid Digital Studio" width="250" height="73">
+    <span class="page-loader__bar" aria-hidden="true"></span>
+  </div>
+  <script>
+    /* Dismiss the loader: after load + a short minimum show time, with a hard timeout. */
+    (function () {
+      var l = document.getElementById("page-loader");
+      if (!l) return;
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce) { if (l.parentNode) l.parentNode.removeChild(l); return; }
+      var start = Date.now(), done = false;
+      function hide() {
+        if (done) return;
+        done = true;
+        var wait = Math.max(0, 500 - (Date.now() - start));
+        setTimeout(function () {
+          l.classList.add("is-done");
+          setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 500);
+        }, wait);
+      }
+      if (document.readyState === "complete") hide();
+      else window.addEventListener("load", hide, { once: true });
+      setTimeout(hide, 2200);
+    })();
+  </script>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ============================================ HEADER ============ -->
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html" aria-label="RoamGrid Digital Studio — home">
-        <img src="assets/logo.svg" alt="RoamGrid Digital Studio" class="logo-img"
-             onerror="this.onerror=null;this.src='assets/roamgrid-logo-black.png';">
+        <img src="assets/logo.svg" alt="RoamGrid Digital Studio" class="logo-img" width="440" height="128"
+             fetchpriority="high" onerror="this.onerror=null;this.src='assets/roamgrid-logo-black.png';">
       </a>
 
       <nav class="nav" id="site-nav" aria-label="Primary">
         <a href="why-you-need-a-website.html">Why a Website</a>
+        <a href="about.html">About</a>
         <a href="pricing.html">Pricing</a>
         <a href="contact.html">Contact</a>
       </nav>
@@ -63,40 +107,40 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy reveal">
-          <p class="eyebrow eyebrow--line">RoamGrid Digital Studio &middot; Kampala &middot; Worldwide</p>
-          <h1>Handcrafted Digital Infrastructure for Growing Brands</h1>
+          <p class="eyebrow eyebrow--line">RoamGrid Digital Studio &middot; Working worldwide</p>
+          <h1>Built for clarity &amp; growth.</h1>
           <p class="lede">
-            We build sharp, fast-loading websites that turn attention into revenue —
-            engineered for mobile-first audiences, tuned for speed, and designed to convert
-            visitors into paying customers while you sleep.
+            We design and build websites for businesses, schools, authors and
+            hospitality venues. Clear to read, easy to use on a phone, and priced
+            before we start.
           </p>
           <div class="btn-row">
-            <a class="btn" href="pricing.html">Explore Packages</a>
+            <a class="btn" href="pricing.html">See Packages</a>
             <a class="btn btn--ghost" href="why-you-need-a-website.html">Why a Website</a>
           </div>
         </div>
 
-        <aside class="hero-meta reveal" aria-label="Studio snapshot">
-          <p class="eyebrow">Studio Snapshot</p>
+        <aside class="hero-meta reveal" aria-label="How we work">
+          <p class="eyebrow">How we work</p>
           <dl class="hero-stats">
             <div>
-              <dt>&lt;1.2s</dt>
-              <dd>Median load</dd>
+              <dt>Fixed</dt>
+              <dd>Price agreed before we start</dd>
             </div>
             <div>
-              <dt>98</dt>
-              <dd>Perf. score</dd>
+              <dt>Mobile</dt>
+              <dd>Built for how customers browse</dd>
             </div>
             <div>
-              <dt>14d</dt>
-              <dd>Typical launch</dd>
+              <dt>Direct</dt>
+              <dd>You talk to the person doing the work</dd>
             </div>
           </dl>
           <p class="hero-note">
             <span class="dot-live" aria-hidden="true"></span>
             <span>
-              Pick your currency in the header — prices here and across the site
-              convert at <span class="mono" data-fx-status>reference rates</span>.
+              Pick your currency in the header. Prices here and on the pricing page
+              follow it, at <span class="mono" data-fx-status>reference rates</span>.
             </span>
           </p>
         </aside>
@@ -107,81 +151,79 @@
     <section class="section section--alt" id="services">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow eyebrow--line">Capabilities</p>
-          <h2>Four disciplines, one standard</h2>
+          <p class="eyebrow eyebrow--line">What we build</p>
+          <h2>Websites for the work you do</h2>
           <p class="muted">
-            Every engagement is scoped, designed, and engineered in-house.
-            No templates resold, no page-builder debt. We build for small
-            businesses, authors, printers, schools, educational institutions,
-            and academy portals alike.
+            Every site is planned, written, designed and built by one studio. No
+            templates resold, no page builders, no jargon. Here is who we build for.
           </p>
         </div>
 
         <div class="grid grid--4">
           <article class="service-card reveal">
             <span class="idx">01</span>
-            <h3>Handcrafted Web Design</h3>
+            <h3>Business websites</h3>
             <p>
-              Layouts drawn for your brand and content first — editorial typography,
-              deliberate hierarchy, and a system your team can extend.
+              A clear site for your shop, clinic, firm or workshop. It says who you are,
+              what you offer and how to reach you — in two taps on a phone.
             </p>
             <ul class="service-list">
-              <li>Custom art direction</li>
-              <li>Design tokens &amp; components</li>
-              <li>Accessibility baked in</li>
+              <li>Home, services and contact pages</li>
+              <li>WhatsApp and call buttons</li>
+              <li>Enquiry form that reaches your inbox</li>
             </ul>
           </article>
 
           <article class="service-card reveal">
             <span class="idx">02</span>
-            <h3>Mobile Optimization</h3>
+            <h3>School &amp; college websites</h3>
             <p>
-              Designed at 360px first, then scaled up. Fluid grids, compressed media,
-              and tap targets that behave on real devices and networks.
+              Admissions, term dates, fees and a prospectus in one place. Parents get
+              answers without calling the office.
             </p>
             <ul class="service-list">
-              <li>Mobile-first layouts</li>
-              <li>3G &amp; 4G performance budgets</li>
-              <li>Device QA on real hardware</li>
+              <li>Admissions steps and forms</li>
+              <li>Fee tables and term dates</li>
+              <li>Direct WhatsApp line for parents</li>
             </ul>
           </article>
 
           <article class="service-card reveal">
             <span class="idx">03</span>
-            <h3>E-Commerce &amp; WhatsApp Catalogs</h3>
+            <h3>Online shops</h3>
             <p>
-              Sell without a marketplace account: product catalogues, mobile-money
-              capture, and order flows that continue in WhatsApp.
+              A catalogue with your products, a simple cart and a clear way to pay.
+              Orders can finish on WhatsApp if that is easier for your buyers.
             </p>
             <ul class="service-list">
-              <li>Catalogue &amp; cart builds</li>
-              <li>MTN, Airtel &amp; M-Pesa flows</li>
-              <li>WhatsApp order hand-off</li>
+              <li>Product catalogue and cart</li>
+              <li>Mobile money instructions</li>
+              <li>Orders sent to WhatsApp</li>
             </ul>
           </article>
 
           <article class="service-card reveal">
             <span class="idx">04</span>
-            <h3>Performance Engineering</h3>
+            <h3>Authors &amp; hospitality</h3>
             <p>
-              Speed is revenue. We set a performance budget at kickoff and defend it
-              through launch — measured on mid-tier phones, not lab machines.
+              Book pages, room and menu listings, booking forms and directions for
+              writers, guest houses, restaurants and lodges.
             </p>
             <ul class="service-list">
-              <li>Core Web Vitals targets</li>
-              <li>Image &amp; font delivery</li>
-              <li>Post-launch monitoring</li>
+              <li>Books, rooms or menus</li>
+              <li>Booking and reservation forms</li>
+              <li>Directions and map links</li>
             </ul>
           </article>
         </div>
 
         <div class="callout reveal" style="max-width:68ch;margin-top:2.25rem;">
-          <h4>For schools, educational institutions &amp; academy portals</h4>
+          <h4>Every build includes</h4>
           <ul class="checklist" style="margin-top:0.75rem;">
-            <li>Candidate success card previews for admissions and marketing</li>
-            <li>Digital prospectus pages with courses, facilities, and term dates</li>
-            <li>School fee structure listings that stay current every term</li>
-            <li>Direct WhatsApp admissions and inquiry flows for parents</li>
+            <li>Hosting set up and ready to go</li>
+            <li>A short training session for your team</li>
+            <li>30 days of support after launch</li>
+            <li>Your domain, your content, your photos — all yours</li>
           </ul>
         </div>
       </div>
@@ -192,11 +234,11 @@
       <div class="wrap">
         <div class="section-head section-head--split">
           <div>
-            <p class="eyebrow eyebrow--line">Work Examples</p>
-            <h2>Three builds you can open and click</h2>
+            <p class="eyebrow eyebrow--line">Example sites</p>
+            <h2>Three example sites you can open</h2>
             <p class="muted">
-              Demo sites we designed and built to show the range: a school, an online
-              shop, and a personal portfolio. Each one carries an “Example site” tag, so
+              We built these three demo sites to show the range: a school, an online
+              shop and a personal portfolio. Each one carries an “Example site” tag, so
               nobody mistakes it for a live client project.
             </p>
           </div>
@@ -206,33 +248,47 @@
         <div class="example-grid">
           <article class="example-card reveal">
             <a class="example-media" href="examples/school/index.html">
-              <img src="examples/school/preview.jpg" alt="Preview of the example school website" width="800" height="500" loading="lazy">
+              <img src="examples/school/preview.jpg" alt="Preview of the example school website" width="800" height="500" loading="lazy" decoding="async">
               <span class="example-tag">Example site</span>
             </a>
             <div class="example-body">
               <p class="eyebrow">School website</p>
               <h3>Amani Secondary School</h3>
               <p>
-                Admissions steps, a published fee table, term dates and a prospectus —
-                laid out for parents who check on a phone.
+                Admissions steps, a fee table, term dates and a prospectus — laid out
+                for parents on a phone.
               </p>
               <a class="link-arrow" href="examples/school/index.html">Open the school site &rarr;</a>
             </div>
           </article>
 
-        
+          <article class="example-card reveal">
+            <a class="example-media" href="examples/shop/index.html">
+              <img src="examples/shop/preview.jpg" alt="Preview of the example online shop" width="800" height="500" loading="lazy" decoding="async">
+              <span class="example-tag">Example site</span>
+            </a>
+            <div class="example-body">
+              <p class="eyebrow">Online shop</p>
+              <h3>Sunda &amp; Co.</h3>
+              <p>
+                A homeware catalogue with a working bag counter, delivery terms and
+                mobile money notes.
+              </p>
+              <a class="link-arrow" href="examples/shop/index.html">Open the shop &rarr;</a>
+            </div>
+          </article>
 
           <article class="example-card reveal">
             <a class="example-media" href="examples/portfolio/index.html">
-              <img src="examples/portfolio/preview.jpg" alt="Preview of the example personal portfolio" width="800" height="500" loading="lazy">
+              <img src="examples/portfolio/preview.jpg" alt="Preview of the example personal portfolio" width="800" height="500" loading="lazy" decoding="async">
               <span class="example-tag">Example site</span>
             </a>
             <div class="example-body">
               <p class="eyebrow">Personal portfolio</p>
               <h3>Achieng Okello</h3>
               <p>
-                A one-person site for a product designer: selected work, a written case
-                study, and a single contact address.
+                A one-person site for a product designer: selected work, one written
+                case study and a single contact address.
               </p>
               <a class="link-arrow" href="examples/portfolio/index.html">Open the portfolio &rarr;</a>
             </div>
@@ -240,8 +296,8 @@
         </div>
 
         <p class="small muted" style="margin-top:1.5rem;">
-          These three are demo builds, not client work. Your own site uses your name,
-          your content, your photos and your colours.
+          Demo builds, not client work. Your own site uses your name, your content,
+          your photos and your colours.
         </p>
       </div>
     </section>
@@ -251,11 +307,12 @@
       <div class="wrap">
         <div class="section-head section-head--split">
           <div>
-            <p class="eyebrow eyebrow--line">Transparent Pricing</p>
-            <h2>Fixed packages, live currency</h2>
+            <p class="eyebrow eyebrow--line">Pricing</p>
+            <h2>Three packages, clear prices</h2>
             <p class="muted">
-              Prices below update the moment you change the currency selector above.
-              Every package includes hosting setup, training, and 30 days of aftercare.
+              Change the currency in the header and every price changes with it. Each
+              price is the base for the scope shown. Anything extra is quoted in
+              writing before we start.
             </p>
           </div>
           <span class="fx-status" data-fx-status>reference rates</span>
@@ -264,51 +321,51 @@
         <div class="grid grid--3">
           <article class="price-card reveal">
             <h3>Single-Page Launch</h3>
-            <p class="price-amount"><span data-usd="150">$150</span></p>
+            <p class="price-amount"><span data-usd="146">$146</span></p>
             <p class="price-note">Base price &middot; one-time &middot; from 5 working days</p>
             <ul class="price-features">
-              <li>One-page conversion site</li>
-              <li>Mobile-first responsive build</li>
-              <li>WhatsApp enquiry button</li>
-              <li>Basic SEO &amp; analytics</li>
-              <li class="is-off">Multi-page architecture</li>
+              <li>One clear page</li>
+              <li>Works well on phones</li>
+              <li>WhatsApp and call buttons</li>
+              <li>Search basics and visit stats</li>
+              <li class="is-off">More than one page</li>
             </ul>
-            <a class="btn btn--ghost btn--block" href="pricing.html#tiers">View full package</a>
+            <a class="btn btn--ghost btn--block" href="pricing.html#tiers">See full package</a>
           </article>
 
           <article class="price-card price-card--featured reveal">
             <span class="price-flag">Most chosen</span>
             <h3>Full Brand &amp; Web Package</h3>
-            <p class="price-amount"><span data-usd="350">$350</span></p>
+            <p class="price-amount"><span data-usd="352">$352</span></p>
             <p class="price-note">Base price &middot; one-time &middot; from 10 working days</p>
             <ul class="price-features">
-              <li>Up to 6 designed pages</li>
-              <li>Brand refresh &amp; logo suite</li>
-              <li>Copywriting for every page</li>
-              <li>Catalogue or booking flow</li>
-              <li>Performance budget &amp; training</li>
+              <li>Up to 6 pages</li>
+              <li>Logo and colour refresh</li>
+              <li>Writing for every page</li>
+              <li>Shop, booking or enquiry forms</li>
+              <li>Training and 30 days aftercare</li>
             </ul>
-            <a class="btn btn--block" href="pricing.html#tiers">View full package</a>
+            <a class="btn btn--block" href="pricing.html#tiers">See full package</a>
           </article>
 
           <article class="price-card reveal">
             <h3>Custom Web App &amp; E-Commerce</h3>
-            <p class="price-amount"><span data-usd="750">$750</span></p>
+            <p class="price-amount"><span data-usd="725">$725</span></p>
             <p class="price-note">Base price &middot; one-time &middot; from 4 weeks</p>
             <ul class="price-features">
-              <li>Storefront or custom logic</li>
-              <li>Mobile-money integrations</li>
-              <li>Accounts, dashboards, exports</li>
-              <li>Staging &amp; deployment pipeline</li>
+              <li>Shop or custom tools</li>
+              <li>Mobile money and card payments</li>
+              <li>Accounts, admin and exports</li>
+              <li>Test site before launch</li>
               <li>90 days priority support</li>
             </ul>
-            <a class="btn btn--ghost btn--block" href="pricing.html#tiers">View full package</a>
+            <a class="btn btn--ghost btn--block" href="pricing.html#tiers">See full package</a>
           </article>
         </div>
 
         <p class="small muted" style="margin-top:1.5rem;">
           Not sure which fits?
-          <a href="contact.html">Send a brief</a> and we will scope it within 24 hours.
+          <a href="contact.html">Send a brief</a> and we will reply within one working day.
         </p>
       </div>
     </section>
@@ -318,10 +375,10 @@
       <div class="wrap">
         <div class="cta-band reveal">
           <div>
-            <h2>Your next customer is already searching.</h2>
+            <h2>Your next customer is already looking.</h2>
             <p>
-              Tell us what you sell and who you sell it to. We reply with a scope,
-              a fixed price, and a launch date — usually within one business day.
+              Tell us what you do and who you serve. You get a clear scope, a fixed
+              price and a start date — usually the next working day.
             </p>
           </div>
           <div class="btn-row">
@@ -338,10 +395,10 @@
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="assets/roamgrid-logo-white.png" alt="RoamGrid Digital Studio" class="logo-img" loading="lazy">
+          <img src="assets/roamgrid-logo-white.png" alt="RoamGrid Digital Studio" class="logo-img" width="440" height="128" loading="lazy" decoding="async">
           <p>
-            Handcrafted digital infrastructure for growing brands —
-            designed, engineered, and maintained from East Africa for the world.
+            Built for clarity &amp; growth. We design and build websites for
+            businesses, schools, authors and hospitality venues, wherever they are.
           </p>
         </div>
 
@@ -349,6 +406,7 @@
           <h4>Pages</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="why-you-need-a-website.html">Why a Website</a></li>
             <li><a href="pricing.html">Pricing</a></li>
             <li><a href="contact.html">Contact</a></li>
@@ -361,7 +419,7 @@
             <li><a href="pricing.html#tiers">Single-Page Launch</a></li>
             <li><a href="pricing.html#tiers">Full Brand &amp; Web</a></li>
             <li><a href="pricing.html#tiers">Custom Web App</a></li>
-            <li><a href="pricing.html#calculator">FX Calculator</a></li>
+            <li><a href="pricing.html#calculator">Currency Converter</a></li>
           </ul>
         </div>
 
@@ -370,7 +428,7 @@
           <ul>
             <li><a href="contact.html">WhatsApp Booking</a></li>
             <li><a href="https://wa.me/256744498583?text=Hello%20RoamGrid%20Digital%20Studio%2C%20I%27d%20like%20a%20quote." data-wa data-wa-text="Hello RoamGrid Digital Studio, I'd like a quote. I found you via {page}." target="_blank" rel="noopener">Direct WhatsApp chat</a></li>
-            <li><a href="mailto:roamgrid.studio@gmail.com">roamgrid.studio@gmail.com</a></li>
+            <li><a href="mailto:hello@roamgrid.co">hello@roamgrid.co</a></li>
             <li><a href="https://instagram.com/offbang.sk" target="_blank" rel="noopener">Instagram &middot; @offbang.sk</a></li>
             <li><a href="https://x.com/offbang.sk" target="_blank" rel="noopener">X &middot; @offbang.sk</a></li>
           </ul>
@@ -378,8 +436,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; <span data-year>2026</span> RoamGrid Digital Studio</span>
-        <span>Built lean &middot; <a href="sitemap.xml">Sitemap</a> &middot; <a href="robots.txt">Robots</a></span>
+        <span>&copy; <span data-year>2026</span> RoamGrid Digital Studio &middot; roamgrid.co</span>
       </div>
     </div>
   </footer>
