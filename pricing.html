@@ -3,10 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pricing &amp; Live Currency Calculator — RoamGrid Digital Studio</title>
-  <meta name="description" content="Transparent package pricing for RoamGrid Digital Studio: Single-Page Launch from $150, Full Brand &amp; Web from $350, Custom Web App from $750 — with a live forex converter for UGX, KES, RWF, SSP, ZAR, USD and GBP.">
+  <title>Pricing &amp; Currency Converter — RoamGrid Digital Studio</title>
+  <meta name="description" content="Clear package prices from RoamGrid Digital Studio: Single-Page Launch from $146, Full Brand &amp; Web from $352, Custom Web App from $725. Switch the currency to see prices in UGX, KES, RWF, SSP, ZAR, USD or GBP.">
+  <link rel="canonical" href="https://roamgrid.co/pricing.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RoamGrid Digital Studio">
+  <meta property="og:title" content="Pricing — RoamGrid Digital Studio">
+  <meta property="og:description" content="Three packages with a fixed base price. See every price in your own currency.">
+  <meta property="og:url" content="https://roamgrid.co/pricing.html">
+  <meta property="og:image" content="https://roamgrid.co/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pricing — RoamGrid Digital Studio">
+  <meta name="twitter:description" content="Three packages with a fixed base price. See every price in your own currency.">
+  <meta name="twitter:image" content="https://roamgrid.co/assets/og-image.png">
+  <meta name="theme-color" content="#F7F4EE">
   <link rel="icon" href="assets/roamgrid-favicon.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=6">
   <script>
     /* Apply the saved color theme before first paint (engine in js/main.js). */
     try {
@@ -17,18 +34,45 @@
   </script>
 </head>
 <body data-page="pricing">
+  <div class="page-loader" id="page-loader" role="status" aria-label="Loading RoamGrid Digital Studio" style="position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;background:#F7F4EE;">
+    <img src="assets/roamgrid-logo-black.png" alt="RoamGrid Digital Studio" width="250" height="73">
+    <span class="page-loader__bar" aria-hidden="true"></span>
+  </div>
+  <script>
+    /* Dismiss the loader: after load + a short minimum show time, with a hard timeout. */
+    (function () {
+      var l = document.getElementById("page-loader");
+      if (!l) return;
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce) { if (l.parentNode) l.parentNode.removeChild(l); return; }
+      var start = Date.now(), done = false;
+      function hide() {
+        if (done) return;
+        done = true;
+        var wait = Math.max(0, 500 - (Date.now() - start));
+        setTimeout(function () {
+          l.classList.add("is-done");
+          setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 500);
+        }, wait);
+      }
+      if (document.readyState === "complete") hide();
+      else window.addEventListener("load", hide, { once: true });
+      setTimeout(hide, 2200);
+    })();
+  </script>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ============================================ HEADER ============ -->
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html" aria-label="RoamGrid Digital Studio — home">
-        <img src="assets/logo.svg" alt="RoamGrid Digital Studio" class="logo-img"
-             onerror="this.onerror=null;this.src='assets/roamgrid-logo-black.png';">
+        <img src="assets/logo.svg" alt="RoamGrid Digital Studio" class="logo-img" width="440" height="128"
+             fetchpriority="high" onerror="this.onerror=null;this.src='assets/roamgrid-logo-black.png';">
       </a>
 
       <nav class="nav" id="site-nav" aria-label="Primary">
         <a href="why-you-need-a-website.html">Why a Website</a>
+        <a href="about.html">About</a>
         <a href="pricing.html" aria-current="page">Pricing</a>
         <a href="contact.html">Contact</a>
       </nav>
@@ -63,12 +107,11 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy reveal">
-          <p class="eyebrow eyebrow--line">Fixed Scope &middot; Fixed Price</p>
-          <h1>Pricing you can plan around</h1>
+          <p class="eyebrow eyebrow--line">Fixed scope &middot; fixed price</p>
+          <h1>Prices you can plan around</h1>
           <p class="lede">
-            Three packages, one currency switcher. Change the selector in the header and
-            every price on this page — and across the site — converts instantly at live
-            exchange rates. No discovery call required to see a number.
+            Three packages with a fixed base price. Pick your currency in the header
+            and every price on this page — and across the site — changes to match.
           </p>
           <div class="btn-row">
             <a class="btn" href="#tiers">Compare packages</a>
@@ -76,14 +119,14 @@
           </div>
         </div>
 
-        <aside class="hero-meta reveal" aria-label="Rate information">
-          <p class="eyebrow">Exchange rates</p>
+        <aside class="hero-meta reveal" aria-label="Currency information">
+          <p class="eyebrow">Currency</p>
           <p class="hero-note">
             <span class="dot-live" aria-hidden="true"></span>
             <span>
-              <strong data-fx-status>reference rates</strong><br>
-              Fetched from a public forex endpoint on load, with your last good rates
-              cached locally as an offline fallback.
+              Prices are set in USD and shown in your chosen currency at
+              <strong data-fx-status>reference rates</strong>. Rates update when you
+              open the page. If you are offline, the last saved rates are used.
             </span>
           </p>
           <p class="small muted">
@@ -99,12 +142,11 @@
         <div class="section-head section-head--split">
           <div>
             <p class="eyebrow eyebrow--line">Packages</p>
-            <h2>Pick the surface area</h2>
+            <h2>Choose what fits your project</h2>
             <p class="muted">
-              Each package is a fixed scope with a fixed base price. Content, integrations,
-              and multi-language needs are quoted on top — always before we start.
-              Built for small businesses, authors, printers, schools, educational
-              institutions, and academy portals alike.
+              Each package has a fixed scope and a fixed base price. Need more pages, a
+              shop or bookings? We quote that in writing before work starts. Most
+              clients are small businesses, schools, authors and hospitality venues.
             </p>
           </div>
           <span class="fx-status" data-fx-status>reference rates</span>
@@ -113,9 +155,8 @@
         <div class="payment-notice reveal" role="note" aria-label="Payment notice">
           <span class="payment-notice__label">Payments</span>
           <p>
-            We are unable to process direct bank transfers at the moment.
-            Payments are accepted via Mobile Money to
-            <a class="mono" href="tel:+256744498583">+256 744 498583</a>.
+            We cannot take direct bank transfers at the moment. Payments go by Mobile
+            Money to <a class="mono" href="tel:+256744498583">+256 744 498583</a>.
           </p>
         </div>
 
@@ -123,21 +164,21 @@
           <!-- Tier 1 -->
           <article class="price-card reveal">
             <h3>Single-Page Launch</h3>
-            <p class="price-amount"><span data-usd="150">$150</span></p>
+            <p class="price-amount"><span data-usd="146">$146</span></p>
             <p class="price-note">Base &middot; one-time &middot; from 5 working days</p>
             <p class="small muted">
-              For traders, vendors, and first-time owners who need one sharp page that
-              converts.
+              For a trader, clinic or first-time owner who needs one clear page that
+              brings in calls and messages.
             </p>
             <ul class="price-features">
-              <li>One conversion-focused page</li>
-              <li>Mobile-first responsive build</li>
-              <li>WhatsApp / call CTA, one tap away</li>
-              <li>Basic SEO: title, description, sitemap</li>
-              <li>Analytics installed and verified</li>
-              <li>Hosting setup + 15-min handover</li>
-              <li class="is-off">Multi-page architecture</li>
-              <li class="is-off">Brand identity work</li>
+              <li>One focused page</li>
+              <li>Works well on phones</li>
+              <li>WhatsApp and call buttons</li>
+              <li>Search basics: title and description</li>
+              <li>Visit tracking installed</li>
+              <li>Hosting set up and short handover</li>
+              <li class="is-off">More than one page</li>
+              <li class="is-off">Logo and brand design</li>
             </ul>
             <a class="btn btn--ghost btn--block"
                href="contact.html?package=Single-Page%20Launch">Choose Launch</a>
@@ -147,20 +188,20 @@
           <article class="price-card price-card--featured reveal">
             <span class="price-flag">Most chosen</span>
             <h3>Full Brand &amp; Web Package</h3>
-            <p class="price-amount"><span data-usd="350">$350</span></p>
+            <p class="price-amount"><span data-usd="352">$352</span></p>
             <p class="price-note">Base &middot; one-time &middot; from 10 working days</p>
-            <p class="small muted" style="color:var(--on-dark-soft);">
-              For established businesses, schools, and institutions ready to look as credible as they are.
+            <p class="small muted">
+              For established businesses, schools and venues that want a site as solid
+              as their reputation.
             </p>
             <ul class="price-features">
-              <li>Up to 6 designed pages</li>
-              <li>Brand refresh: logo suite, palette, type</li>
-              <li>Copywriting for every page</li>
-              <li>Catalogue, booking, or enquiry flow</li>
-              <li>Mobile money payment instructions</li>
-              <li>Performance budget enforced</li>
-              <li>Team training session + 30 days aftercare</li>
-              <li>Quarterly check-in for 1 year</li>
+              <li>Up to 6 pages</li>
+              <li>Logo and colour refresh</li>
+              <li>Writing for every page</li>
+              <li>Shop, booking or enquiry forms</li>
+              <li>Mobile money payment notes</li>
+              <li>Team training and 30 days aftercare</li>
+              <li>Check-in every quarter for one year</li>
             </ul>
             <a class="btn btn--block"
                href="contact.html?package=Full%20Brand%20%26%20Web%20Package">Choose Brand &amp; Web</a>
@@ -169,20 +210,20 @@
           <!-- Tier 3 -->
           <article class="price-card reveal">
             <h3>Custom Web App &amp; E-Commerce</h3>
-            <p class="price-amount"><span data-usd="750">$750</span></p>
+            <p class="price-amount"><span data-usd="725">$725</span></p>
             <p class="price-note">Base &middot; one-time &middot; from 4 weeks</p>
             <p class="small muted">
-              For sellers and operators who need accounts, carts, and custom logic.
+              For sellers and teams that need a shop, accounts or their own tools.
             </p>
             <ul class="price-features">
-              <li>Storefront or custom application logic</li>
-              <li>Mobile-money &amp; card integrations</li>
-              <li>Customer accounts, dashboards, exports</li>
-              <li>Order notifications to WhatsApp</li>
-              <li>Staging environment + deployment pipeline</li>
-              <li>Admin training and documentation</li>
+              <li>Shop or custom tools</li>
+              <li>Mobile money and card payments</li>
+              <li>Customer accounts and admin</li>
+              <li>Order alerts on WhatsApp</li>
+              <li>Test site before launch</li>
+              <li>Admin training and written notes</li>
               <li>90 days priority support</li>
-              <li class="is-off">Native mobile apps</li>
+              <li class="is-off">Mobile apps</li>
             </ul>
             <a class="btn btn--ghost btn--block"
                href="contact.html?package=Custom%20Web%20App%20%26%20E-Commerce">Choose Custom</a>
@@ -190,17 +231,16 @@
         </div>
 
         <p class="small muted center-x text-center" style="margin-top:1.75rem;max-width:60ch;">
-          All packages include responsive builds, launch QA on real devices, and a
-          documented handover. Hosting and domain fees are passed through at cost —
-          typically <span data-usd="40">$40</span> or less per year.
+          Every package includes a site that works on phones, a check on real devices
+          before launch, and a proper handover. Hosting and domain fees are passed on
+          at cost — usually <span data-usd="40">$40</span> or less per year.
         </p>
 
         <div class="callout reveal" style="max-width:64ch;margin:1.75rem auto 0;">
-          <h4>For schools, educational institutions &amp; academy portals</h4>
+          <h4>For schools and colleges</h4>
           <p>
-            Candidate success card previews, digital prospectus pages, school fee
-            structure listings, and direct WhatsApp admissions and inquiry flows —
-            scoped into any package at a fixed price.
+            Admissions pages, a digital prospectus, fee tables that are easy to update,
+            and a WhatsApp line for parents. Add it to any package at a fixed price.
           </p>
         </div>
       </div>
@@ -211,14 +251,14 @@
       <div class="wrap">
         <div class="section-head">
           <p class="eyebrow eyebrow--line">Side by side</p>
-          <h2>What changes between tiers</h2>
+          <h2>What is in each package</h2>
         </div>
 
         <div class="table-wrap reveal">
           <table class="compare">
             <thead>
               <tr>
-                <th scope="col">Capability</th>
+                <th scope="col">Included</th>
                 <th scope="col">Single-Page</th>
                 <th scope="col">Brand &amp; Web</th>
                 <th scope="col">Custom App</th>
@@ -226,55 +266,55 @@
             </thead>
             <tbody>
               <tr>
-                <td>Pages / screens</td>
+                <td>Pages</td>
                 <td>1</td>
                 <td>Up to 6</td>
-                <td>Unlimited, scoped</td>
+                <td>As scoped</td>
               </tr>
               <tr>
-                <td>Mobile-first build</td>
-                <td class="is-yes">Yes</td>
-                <td class="is-yes">Yes</td>
-                <td class="is-yes">Yes</td>
-              </tr>
-              <tr>
-                <td>WhatsApp enquiry flow</td>
+                <td>Works on phones</td>
                 <td class="is-yes">Yes</td>
                 <td class="is-yes">Yes</td>
                 <td class="is-yes">Yes</td>
               </tr>
               <tr>
-                <td>Brand identity work</td>
+                <td>WhatsApp enquiry button</td>
+                <td class="is-yes">Yes</td>
+                <td class="is-yes">Yes</td>
+                <td class="is-yes">Yes</td>
+              </tr>
+              <tr>
+                <td>Logo and brand work</td>
                 <td class="is-no">—</td>
                 <td class="is-yes">Included</td>
                 <td class="is-yes">Included</td>
               </tr>
               <tr>
-                <td>Product catalogue &amp; cart</td>
+                <td>Shop and cart</td>
                 <td class="is-no">—</td>
                 <td>Optional add-on</td>
                 <td class="is-yes">Yes</td>
               </tr>
               <tr>
-                <td>Mobile-money integration</td>
+                <td>Mobile money</td>
                 <td class="is-no">—</td>
-                <td>Payment instructions</td>
-                <td class="is-yes">Automated</td>
+                <td>Payment notes</td>
+                <td class="is-yes">Set up for you</td>
               </tr>
               <tr>
-                <td>Accounts &amp; dashboards</td>
+                <td>Accounts and admin</td>
                 <td class="is-no">—</td>
                 <td class="is-no">—</td>
                 <td class="is-yes">Yes</td>
               </tr>
               <tr>
-                <td>Copywriting</td>
-                <td>Headline + sections</td>
+                <td>Writing</td>
+                <td>Headline and sections</td>
                 <td class="is-yes">Every page</td>
                 <td class="is-yes">Every screen</td>
               </tr>
               <tr>
-                <td>Aftercare</td>
+                <td>Support after launch</td>
                 <td>15 days</td>
                 <td>30 days + quarterly</td>
                 <td>90 days priority</td>
@@ -295,11 +335,11 @@
     <section class="section" id="calculator">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow eyebrow--line">Live Forex</p>
-          <h2>Currency calculator</h2>
+          <p class="eyebrow eyebrow--line">Currency converter</p>
+          <h2>Convert any amount</h2>
           <p class="muted">
-            Enter any amount in your currency and see it in all seven, at the same rates
-            that price the packages above.
+            Type an amount and see it in all seven currencies, at the same rates used
+            for the prices above.
           </p>
         </div>
 
@@ -307,7 +347,7 @@
           <div class="fx-field">
             <label for="fx-amount">Amount</label>
             <div class="fx-input-row">
-              <input type="number" id="fx-amount" data-fx-source-input value="150" min="1" step="1"
+              <input type="number" id="fx-amount" data-fx-source-input value="146" min="1" step="1"
                      inputmode="decimal" aria-describedby="fx-hint">
               <select id="fx-from" data-fx-from aria-label="Source currency">
                 <option value="UGX">UGX</option>
@@ -331,7 +371,7 @@
 
           <div class="fx-output">
             <span class="eyebrow">Converted total</span>
-            <span class="converted" data-fx-result>$150</span>
+            <span class="converted" data-fx-result>$146</span>
             <span class="small muted">Base: <span class="mono" id="fx-base-label">USD</span> &middot; updates live</span>
 
             <ul class="fx-rates" data-fx-table aria-label="Converted value in each supported currency"></ul>
@@ -343,21 +383,23 @@
             <h4>Pay in your currency</h4>
             <p>
               Invoices are issued in USD, but we quote and accept payment in UGX, KES,
-              RWF, SSP, ZAR, or GBP at the day's rate — MTN, Airtel, or M-Pesa mobile money.
+              RWF, SSP, ZAR or GBP at the day's rate — by MTN, Airtel or M-Pesa mobile
+              money.
             </p>
           </div>
           <div class="callout reveal">
-            <h4>No rate surprises</h4>
+            <h4>Price held for 7 days</h4>
             <p>
-              Your quoted figure is locked for 7 days from issue. If a market moves hard
-              in that window, we absorb it — you do not re-quote mid-project.
+              Your quote stays fixed for 7 days from the day we send it. If the market
+              moves in that window, we absorb the difference. We do not re-quote
+              mid-project.
             </p>
           </div>
           <div class="callout reveal">
-            <h4>Staged payments</h4>
+            <h4>Pay in two parts</h4>
             <p>
-              50% to begin, 50% at launch for standard packages. Custom apps bill against
-              agreed milestones instead.
+              50% to begin and 50% at launch for standard packages. Custom apps are
+              billed against agreed milestones instead.
             </p>
           </div>
         </div>
@@ -376,45 +418,43 @@
           <details class="callout">
             <h4>Is the base price the final price?</h4>
             <p>
-              For the scope listed, yes. Anything outside scope — extra pages, bespoke
-              integrations, large content migrations — is quoted in writing before work
-              begins. We do not issue surprise invoices.
+              Yes, for the scope listed. Extra pages, custom work or large content
+              moves are quoted in writing before we start. You will not get a surprise
+              bill.
             </p>
           </details>
 
           <details class="callout">
-            <h4>Which payment methods do you accept?</h4>
+            <h4>How do I pay?</h4>
             <p>
-              MTN Mobile Money, Airtel Money, and M-Pesa to +256 744 498583. International
-              cards via invoice for GBP and ZAR clients. Direct bank transfers are
-              unavailable at the moment.
+              MTN Mobile Money, Airtel Money or M-Pesa to +256 744 498583. Clients
+              outside East Africa can pay by card on invoice. We cannot take direct
+              bank transfers at the moment.
             </p>
           </details>
 
           <details class="callout">
-            <h4>Do you work with clients outside East Africa?</h4>
+            <h4>Do you work with clients outside Uganda?</h4>
             <p>
-              Regularly. The studio runs on East Africa Time with overlap hours for
-              European and Gulf time zones; async updates land in email or WhatsApp
-              daily either way.
+              Yes. We work in East Africa Time and keep hours that overlap with Europe
+              and the Gulf. You get an update by email or WhatsApp every working day.
             </p>
           </details>
 
           <details class="callout">
             <h4>What happens after launch?</h4>
             <p>
-              Every package includes aftercare — a defined window of free fixes and
-              questions. Beyond that, optional care plans cover updates, backups, and
-              small content changes monthly.
+              Every package includes a set period of free fixes and questions. After
+              that, you can ask for a monthly care plan for updates, backups and small
+              content changes.
             </p>
           </details>
 
           <details class="callout">
             <h4>How current are the exchange rates?</h4>
             <p>
-              The site fetches live rates on load from a public forex endpoint and caches
-              the last good result. If you are offline, cached or reference rates are
-              used and labeled as such in the header notes.
+              Rates update when you open the page. If you are offline, the site uses
+              the last saved rates and says so in the header.
             </p>
           </details>
         </div>
@@ -426,10 +466,10 @@
       <div class="wrap">
         <div class="cta-band reveal">
           <div>
-            <h2>Know the number. Pick the date.</h2>
+            <h2>Know the price. Pick a start date.</h2>
             <p>
-              Send your package choice and a line about your business — you get a scope,
-              a fixed price, and available start dates back within one business day.
+              Send your package choice and a line about your project. You get a scope,
+              a fixed price and open start dates within one working day.
             </p>
           </div>
           <div class="btn-row">
@@ -446,10 +486,10 @@
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="assets/roamgrid-logo-white.png" alt="RoamGrid Digital Studio" class="logo-img" loading="lazy">
+          <img src="assets/roamgrid-logo-white.png" alt="RoamGrid Digital Studio" class="logo-img" width="440" height="128" loading="lazy" decoding="async">
           <p>
-            Handcrafted digital infrastructure for growing brands —
-            designed, engineered, and maintained from East Africa for the world.
+            Built for clarity &amp; growth. We design and build websites for
+            businesses, schools, authors and hospitality venues, wherever they are.
           </p>
         </div>
 
@@ -457,6 +497,7 @@
           <h4>Pages</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="why-you-need-a-website.html">Why a Website</a></li>
             <li><a href="pricing.html">Pricing</a></li>
             <li><a href="contact.html">Contact</a></li>
@@ -469,7 +510,7 @@
             <li><a href="pricing.html#tiers">Single-Page Launch</a></li>
             <li><a href="pricing.html#tiers">Full Brand &amp; Web</a></li>
             <li><a href="pricing.html#tiers">Custom Web App</a></li>
-            <li><a href="pricing.html#calculator">FX Calculator</a></li>
+            <li><a href="pricing.html#calculator">Currency Converter</a></li>
           </ul>
         </div>
 
@@ -478,7 +519,7 @@
           <ul>
             <li><a href="contact.html">WhatsApp Booking</a></li>
             <li><a href="https://wa.me/256744498583?text=Hello%20RoamGrid%20Digital%20Studio%2C%20I%27d%20like%20a%20quote." data-wa data-wa-text="Hello RoamGrid Digital Studio, I'd like a quote. I found you via {page}." target="_blank" rel="noopener">Direct WhatsApp chat</a></li>
-            <li><a href="mailto:roamgrid.studio@gmail.com">roamgrid.studio@gmail.com</a></li>
+            <li><a href="mailto:hello@roamgrid.co">hello@roamgrid.co</a></li>
             <li><a href="https://instagram.com/offbang.sk" target="_blank" rel="noopener">Instagram &middot; @offbang.sk</a></li>
             <li><a href="https://x.com/offbang.sk" target="_blank" rel="noopener">X &middot; @offbang.sk</a></li>
           </ul>
@@ -486,8 +527,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; <span data-year>2026</span> RoamGrid Digital Studio</span>
-        <span>Built lean &middot; <a href="sitemap.xml">Sitemap</a> &middot; <a href="robots.txt">Robots</a></span>
+        <span>&copy; <span data-year>2026</span> RoamGrid Digital Studio &middot; roamgrid.co</span>
       </div>
     </div>
   </footer>
