@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
   <script>
     /* Apply the saved color theme before first paint (engine in js/main.js). */
     try {
@@ -415,8 +415,11 @@
         </div>
 
         <div class="stack">
-          <
-            <h4>Is the base price the final price?</h4>class="callout">
+          <details class="callout faq">
+            <summary>
+              <h4>Is the base price the final price?</h4>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </summary>
             <p>
               Yes, for the scope listed. Extra pages, custom work or large content
               moves are quoted in writing before we start. You will not get a surprise
@@ -424,23 +427,34 @@
             </p>
           </details>
 
-          <details class="callout">
-            <h4>How do I pay?</h4>
+          <details class="callout faq">
+            <summary>
+              <h4>How do I pay?</h4>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </summary>
             <p>
               MTN Mobile Money, Airtel Money or M-Pesa to +256 744 498583. Clients
               outside East Africa can pay by card on invoice. We cannot take direct
               bank transfers at the moment.
             </p>
-          <
-            <h4>Do you work with clients outside Uganda?</h4>class="callout">
+          </details>
+
+          <details class="callout faq">
+            <summary>
+              <h4>Do you work with clients outside Uganda?</h4>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </summary>
             <p>
               Yes. We work in East Africa Time and keep hours that overlap with Europe
               and the Gulf. You get an update by email or WhatsApp every working day.
             </p>
           </details>
 
-         <
-            <h4>What happens after launch?</h4>class="callout">
+          <details class="callout faq">
+            <summary>
+              <h4>What happens after launch?</h4>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </summary>
             <p>
               Every package includes a set period of free fixes and questions. After
               that, you can ask for a monthly care plan for updates, backups and small
@@ -448,8 +462,11 @@
             </p>
           </details>
 
-          <
-            <h4>How current are the exchange rates?</h4>class="callout">
+          <details class="callout faq">
+            <summary>
+              <h4>How current are the exchange rates?</h4>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </summary>
             <p>
               Rates update when you open the page. If you are offline, the site uses
               the last saved rates and says so in the header.
@@ -531,6 +548,7 @@
   </footer>
 
   <script src="js/currency.js" defer></script>
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=2" defer></script>
 </body>
 </html>
+
